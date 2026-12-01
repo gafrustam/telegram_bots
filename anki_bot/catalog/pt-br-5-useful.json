@@ -1,0 +1,762 @@
+{
+ "order": 5,
+ "lang": "pt-BR",
+ "emoji": "💬",
+ "name": "Полезные слова и фразы · PT-BR",
+ "description": "150 слов и фраз, без которых не обойтись: приветствия и вежливость, местоимения (você, meu, esse…), вопросительные слова, «когда» и «где» (сегодня, уже, вон там, направо…), связки (но, если, поэтому) и разговорные бразильские «a gente», «né?», «cadê?», «tá bom», «valeu». Под ответом — примеры из живой бразильской речи: на каждое значение и каждую форму.",
+ "cards": [
+  [
+   "Oi!",
+   "Привет!",
+   "Oi, tudo bem? — Привет, как дела?"
+  ],
+  [
+   "obrigado / obrigada",
+   "спасибо (говорит мужчина / женщина)",
+   "*Obrigado* pela ajuda! — Спасибо за помощь!\nMuito *obrigada*! — Большое спасибо!"
+  ],
+  [
+   "sim",
+   "да",
+   "Sim, claro! — Да, конечно!"
+  ],
+  [
+   "por favor",
+   "пожалуйста (просьба)",
+   "Uma água, por favor. — Воды, пожалуйста."
+  ],
+  [
+   "o que",
+   "что",
+   "O que é isso? — Что это?"
+  ],
+  [
+   "hoje",
+   "сегодня",
+   "Hoje está calor. — Сегодня жарко."
+  ],
+  [
+   "Tudo bem?",
+   "Как дела? Всё хорошо?",
+   "*Tudo bem*, e você? — Хорошо, а у тебя?\nVocê caiu! *Tudo bem*? — Ты упал! Всё хорошо?"
+  ],
+  [
+   "não",
+   "нет; не",
+   "*Não* sei. — Не знаю.\n— Quer café? — *Não*, obrigado. — Хочешь кофе? — Нет, спасибо."
+  ],
+  [
+   "onde",
+   "где",
+   "Onde você mora? — Где ты живёшь?"
+  ],
+  [
+   "de nada",
+   "пожалуйста (в ответ на «спасибо»)",
+   "— Obrigado! — De nada! — Спасибо! — Не за что!"
+  ],
+  [
+   "agora",
+   "сейчас",
+   "Agora não posso. — Сейчас не могу."
+  ],
+  [
+   "muito",
+   "очень; много",
+   "*Muito* prazer! — Очень приятно!\nTenho *muito* trabalho. — У меня много работы."
+  ],
+  [
+   "quem",
+   "кто",
+   "Quem é ele? — Кто он?"
+  ],
+  [
+   "também",
+   "тоже",
+   "Eu também! — Я тоже!"
+  ],
+  [
+   "tchau",
+   "пока",
+   "Tchau, até amanhã! — Пока, до завтра!"
+  ],
+  [
+   "amanhã",
+   "завтра",
+   "A gente se vê amanhã. — Увидимся завтра."
+  ],
+  [
+   "quando",
+   "когда",
+   "Quando você chega? — Когда ты приезжаешь?"
+  ],
+  [
+   "com licença",
+   "извините (разрешите пройти / обратиться)",
+   "*Com licença*, onde fica o metrô? — Извините, где метро?\n*Com licença*, posso passar? — Извините, можно пройти?"
+  ],
+  [
+   "mas",
+   "но",
+   "Quero, mas não posso. — Хочу, но не могу."
+  ],
+  [
+   "bom dia",
+   "доброе утро; добрый день (до полудня)",
+   "*Bom dia*! Tudo bem? — Доброе утро! Как дела?\n*Bom dia*, um café, por favor. — Добрый день, кофе, пожалуйста."
+  ],
+  [
+   "por que",
+   "почему? (вопрос)",
+   "Por que você está aqui? — Почему ты здесь?"
+  ],
+  [
+   "aqui",
+   "здесь, тут",
+   "Eu moro aqui. — Я живу здесь."
+  ],
+  [
+   "sempre",
+   "всегда",
+   "Eu sempre tomo café de manhã. — Я всегда пью кофе утром."
+  ],
+  [
+   "desculpa",
+   "извини, прости",
+   "Desculpa, não entendi. — Извини, я не понял."
+  ],
+  [
+   "como",
+   "как",
+   "Como você se chama? — Как тебя зовут?"
+  ],
+  [
+   "ontem",
+   "вчера",
+   "Ontem choveu muito. — Вчера шёл сильный дождь."
+  ],
+  [
+   "um pouco",
+   "немного; чуть-чуть",
+   "Falo um pouco de português. — Я немного говорю по-португальски."
+  ],
+  [
+   "boa tarde",
+   "добрый день (после полудня)",
+   "Boa tarde! Posso ajudar? — Добрый день! Чем могу помочь?"
+  ],
+  [
+   "já",
+   "уже",
+   "Já comi. — Я уже поел."
+  ],
+  [
+   "quanto / quanta",
+   "сколько",
+   "*Quanto* custa? — Сколько стоит?\n*Quanta* gente! — Сколько народу!"
+  ],
+  [
+   "porque",
+   "потому что",
+   "Não vou porque estou cansado. — Я не пойду, потому что устал."
+  ],
+  [
+   "lá",
+   "там",
+   "O que tem lá? — Что там?"
+  ],
+  [
+   "nunca",
+   "никогда",
+   "Nunca fui à Bahia. — Я никогда не был в Баие."
+  ],
+  [
+   "depois",
+   "потом, позже",
+   "A gente se fala depois. — Поговорим потом."
+  ],
+  [
+   "qual",
+   "какой, который (из)",
+   "*Qual* é o seu telefone? — Какой у тебя номер телефона?\n*Qual* você prefere? — Какой из них тебе больше нравится?\n*Quais* são as opções? — Какие есть варианты?"
+  ],
+  [
+   "ainda",
+   "ещё, до сих пор («ainda não» — ещё нет)",
+   "*Ainda* não. — Ещё нет.\nEle *ainda* mora aqui. — Он до сих пор живёт здесь."
+  ],
+  [
+   "boa noite",
+   "добрый вечер; спокойной ночи",
+   "*Boa noite*, durma bem! — Спокойной ночи, спи хорошо!\n*Boa noite*, tem mesa para dois? — Добрый вечер, есть столик на двоих?"
+  ],
+  [
+   "talvez",
+   "может быть",
+   "Talvez amanhã. — Может, завтра."
+  ],
+  [
+   "tudo",
+   "всё",
+   "Tudo certo! — Всё в порядке!"
+  ],
+  [
+   "às vezes",
+   "иногда",
+   "Às vezes eu cozinho. — Иногда я готовлю."
+  ],
+  [
+   "então",
+   "тогда; итак, ну",
+   "*Então*, vamos? — Ну что, пойдём?\nNão quer? *Então* eu como. — Не хочешь? Тогда я съем."
+  ],
+  [
+   "cedo",
+   "рано",
+   "Eu acordo cedo. — Я рано просыпаюсь."
+  ],
+  [
+   "mais",
+   "больше; ещё («mais um» — ещё один)",
+   "*Mais* um café, por favor. — Ещё один кофе, пожалуйста.\nQuero ganhar *mais*. — Хочу зарабатывать больше."
+  ],
+  [
+   "nada",
+   "ничего",
+   "Não tenho nada. — У меня ничего нет."
+  ],
+  [
+   "ou",
+   "или",
+   "Café ou chá? — Кофе или чай?"
+  ],
+  [
+   "Pode repetir?",
+   "Можете повторить?",
+   "Desculpa, pode repetir? — Извините, можете повторить?"
+  ],
+  [
+   "tarde",
+   "поздно",
+   "Já é tarde. — Уже поздно."
+  ],
+  [
+   "Tá bom. / Beleza!",
+   "Ладно. / Окей! (разг.)",
+   "*Tá bom*, até mais! — Ладно, до встречи!\n*Beleza*, te vejo às oito! — Окей, увидимся в восемь!"
+  ],
+  [
+   "a gente",
+   "мы (разг., вместо «nós»)",
+   "A gente vai à praia. — Мы идём на пляж."
+  ],
+  [
+   "A conta, por favor.",
+   "Счёт, пожалуйста.",
+   "A conta, por favor. Aceita cartão? — Счёт, пожалуйста. Картой можно?"
+  ],
+  [
+   "você",
+   "ты; вы (обычное обращение)",
+   "*Você* é daqui? — Ты местный?\n*Você* pode me ajudar? — Вы можете мне помочь?"
+  ],
+  [
+   "ele / ela",
+   "он / она",
+   "*Ele* é meu irmão. — Он мой брат.\n*Ela* é minha irmã. — Она моя сестра."
+  ],
+  [
+   "isso",
+   "это (то, о чём речь)",
+   "O que é isso? — Что это?"
+  ],
+  [
+   "meu / minha",
+   "мой / моя",
+   "Esse é o *meu* filho. — Это мой сын.\nEssa é a *minha* casa. — Это мой дом."
+  ],
+  [
+   "Olá!",
+   "Здравствуйте!",
+   "Olá, tudo bem? — Здравствуйте, как дела?"
+  ],
+  [
+   "se",
+   "если",
+   "Se chover, a gente fica em casa. — Если пойдёт дождь, останемся дома."
+  ],
+  [
+   "só",
+   "только; один, в одиночку",
+   "*Só* um minuto! — Минутку!\nTenho *só* dez reais. — У меня только десять реалов.\nEla mora *só*. — Она живёт одна."
+  ],
+  [
+   "de novo",
+   "снова, опять",
+   "Fala de novo, por favor. — Повтори, пожалуйста."
+  ],
+  [
+   "esse / essa",
+   "этот / эта",
+   "*Esse* ônibus vai ao centro? — Этот автобус идёт в центр?\nQuanto custa *essa* camisa? — Сколько стоит эта рубашка?"
+  ],
+  [
+   "eles / elas",
+   "они",
+   "*Eles* moram no Rio. — Они живут в Рио.\n*Elas* são minhas amigas. — Они мои подруги."
+  ],
+  [
+   "E aí?",
+   "Как оно? Как жизнь? (разг.)",
+   "E aí, beleza? — Как оно, всё норм?"
+  ],
+  [
+   "seu / sua",
+   "твой, ваш; его, её",
+   "Qual é o *seu* nome? — Как тебя зовут?\nA *sua* mala é essa? — Ваш чемодан вот этот?\nO Pedro mora com a *sua* mãe. — Педру живёт со своей мамой."
+  ],
+  [
+   "cadê?",
+   "где? (разг.)",
+   "Cadê o meu celular? — Где мой телефон?"
+  ],
+  [
+   "ninguém",
+   "никто",
+   "Não tem ninguém em casa. — Дома никого нет."
+  ],
+  [
+   "Valeu!",
+   "Спасибо! (разг.)",
+   "Valeu, cara! — Спасибо, чувак!"
+  ],
+  [
+   "por isso",
+   "поэтому",
+   "Choveu, por isso fiquei em casa. — Шёл дождь, поэтому я остался дома."
+  ],
+  [
+   "de manhã",
+   "утром",
+   "De manhã eu tomo café. — Утром я пью кофе."
+  ],
+  [
+   "né?",
+   "да? правда? (хвостик в конце фразы)",
+   "Tá quente hoje, né? — Жарко сегодня, да?"
+  ],
+  [
+   "dele / dela",
+   "его / её (чей)",
+   "A casa *dele* é grande. — Его дом большой.\nO carro *dela* é novo. — У неё новая машина."
+  ],
+  [
+   "Nossa!",
+   "Ого! Ничего себе!",
+   "Nossa, que calor! — Ого, ну и жара!"
+  ],
+  [
+   "alguém",
+   "кто-то, кто-нибудь",
+   "Alguém fala inglês? — Кто-нибудь говорит по-английски?"
+  ],
+  [
+   "Até logo!",
+   "До скорого!",
+   "Tchau, até logo! — Пока, до скорого!"
+  ],
+  [
+   "nós",
+   "мы (стандартное; в речи чаще «a gente»)",
+   "Nós somos russos. — Мы русские."
+  ],
+  [
+   "aí",
+   "там (рядом с тобой); и тут, потом (разг.)",
+   "Você está *aí*? — Ты там?\nCheguei em casa, *aí* começou a chover. — Я пришёл домой, и тут пошёл дождь."
+  ],
+  [
+   "menos",
+   "меньше; минус",
+   "*Menos* açúcar, por favor. — Поменьше сахара, пожалуйста.\nDez *menos* dois são oito. — Десять минус два — восемь."
+  ],
+  [
+   "Que pena!",
+   "Как жаль!",
+   "Você não vem? Que pena! — Ты не придёшь? Как жаль!"
+  ],
+  [
+   "à noite",
+   "вечером, ночью",
+   "*À noite* a gente sai. — Вечером мы идём гулять.\n*À noite* eu durmo mal. — Ночью я плохо сплю."
+  ],
+  [
+   "algum / alguma",
+   "какой-нибудь, некоторый",
+   "*Algum* problema? — Какие-то проблемы?\nTem *alguma* pergunta? — Есть какие-нибудь вопросы?"
+  ],
+  [
+   "Com certeza!",
+   "Конечно! Обязательно!",
+   "— Você vem? — Com certeza! — Придёшь? — Обязательно!"
+  ],
+  [
+   "de onde",
+   "откуда",
+   "De onde você é? — Откуда ты?"
+  ],
+  [
+   "logo",
+   "скоро; сразу",
+   "Volto *logo*. — Скоро вернусь.\n*Logo* depois do almoço eu saio. — Я выхожу сразу после обеда."
+  ],
+  [
+   "Parabéns!",
+   "Поздравляю! С днём рождения!",
+   "*Parabéns* pelo novo emprego! — Поздравляю с новой работой!\n*Parabéns*! Quantos anos você faz? — С днём рождения! Сколько тебе исполняется?"
+  ],
+  [
+   "me / te",
+   "меня, мне / тебя, тебе",
+   "Ele *me* viu. — Он меня увидел.\n*Me* liga amanhã. — Позвони мне завтра.\nEu *te* amo. — Я тебя люблю.\nEu *te* ligo amanhã. — Я позвоню тебе завтра."
+  ],
+  [
+   "quase",
+   "почти",
+   "Já está quase pronto. — Уже почти готово."
+  ],
+  [
+   "Que bom!",
+   "Как хорошо! Здорово!",
+   "Você passou? Que bom! — Ты сдал? Здорово!"
+  ],
+  [
+   "ali",
+   "вон там (видно отсюда)",
+   "O banheiro é ali. — Туалет вон там."
+  ],
+  [
+   "nenhum / nenhuma",
+   "ни один, никакой",
+   "Não tem *nenhum* problema. — Никаких проблем.\nNão tenho *nenhuma* ideia. — Понятия не имею."
+  ],
+  [
+   "Sei lá.",
+   "Без понятия. (разг.)",
+   "— Onde ele está? — Sei lá. — Где он? — Без понятия."
+  ],
+  [
+   "à tarde",
+   "днём (после полудня)",
+   "À tarde eu trabalho em casa. — Днём я работаю из дома."
+  ],
+  [
+   "comigo",
+   "со мной",
+   "Você vem comigo? — Ты пойдёшь со мной?"
+  ],
+  [
+   "também não",
+   "тоже нет; я тоже не",
+   "— Não gosto de chuva. — Eu *também não*. — Не люблю дождь. — Я тоже.\nEle *também não* sabe. — Он тоже не знает."
+  ],
+  [
+   "Boa sorte!",
+   "Удачи!",
+   "Boa sorte na prova! — Удачи на экзамене!"
+  ],
+  [
+   "demais",
+   "слишком; очень, супер (разг.)",
+   "Esse filme é bom *demais*! — Этот фильм просто супер!\nAqui é caro *demais*. — Здесь слишком дорого."
+  ],
+  [
+   "pra onde",
+   "куда",
+   "Pra onde você vai? — Куда ты идёшь?"
+  ],
+  [
+   "nosso / nossa",
+   "наш / наша",
+   "O *nosso* voo é às dez. — Наш рейс в десять.\nA *nossa* casa é perto daqui. — Наш дом недалеко отсюда."
+  ],
+  [
+   "Tanto faz.",
+   "Без разницы.",
+   "— Praia ou piscina? — Tanto faz. — Пляж или бассейн? — Без разницы."
+  ],
+  [
+   "daqui a pouco",
+   "скоро, чуть позже",
+   "Daqui a pouco eu chego. — Скоро буду."
+  ],
+  [
+   "perto",
+   "близко, недалеко",
+   "É perto daqui? — Это близко отсюда?"
+  ],
+  [
+   "Desculpa, não entendi.",
+   "Извини, я не понял.",
+   "Desculpa, não entendi. Pode falar mais devagar? — Извини, не понял. Можешь помедленнее?"
+  ],
+  [
+   "todo mundo",
+   "все (люди)",
+   "Todo mundo gosta de futebol aqui. — Здесь все любят футбол."
+  ],
+  [
+   "Bom apetite!",
+   "Приятного аппетита!",
+   "O jantar está pronto. Bom apetite! — Ужин готов. Приятного аппетита!"
+  ],
+  [
+   "vocês",
+   "вы (несколько человек)",
+   "Vocês querem café? — Хотите кофе?"
+  ],
+  [
+   "antes",
+   "раньше, сначала",
+   "*Antes* eu morava em Moscou. — Раньше я жил в Москве.\n*Antes* vou tomar um banho. — Сначала приму душ."
+  ],
+  [
+   "Como se diz … em português?",
+   "Как сказать … по-португальски?",
+   "Como se diz «спасибо» em português? — Как сказать «спасибо» по-португальски?"
+  ],
+  [
+   "à direita / à esquerda",
+   "направо, справа / налево, слева",
+   "Vira *à direita* no sinal. — На светофоре поверни направо.\nO banco fica *à direita*. — Банк справа.\nVira *à esquerda* na esquina. — На углу поверни налево.\nA farmácia fica *à esquerda*. — Аптека слева."
+  ],
+  [
+   "Sinto muito.",
+   "Мне очень жаль. (сочувствие)",
+   "Sinto muito pela sua perda. — Соболезную вашей утрате."
+  ],
+  [
+   "pouco / pouca",
+   "мало",
+   "Tenho *pouco* tempo. — У меня мало времени.\nTem *pouca* gente aqui. — Здесь мало народу."
+  ],
+  [
+   "aquele / aquela",
+   "тот / та (вон там)",
+   "*Aquele* homem é o meu pai. — Тот мужчина — мой отец.\nQuem é *aquela* mulher? — Кто та женщина?"
+  ],
+  [
+   "anteontem",
+   "позавчера",
+   "Cheguei anteontem. — Я приехал позавчера."
+  ],
+  [
+   "Imagina!",
+   "Да что вы! Не за что!",
+   "— Obrigado pela ajuda! — *Imagina*! — Спасибо за помощь! — Да не за что!\n— Desculpe o incômodo. — *Imagina*! — Простите за беспокойство. — Да что вы!"
+  ],
+  [
+   "alguma coisa",
+   "что-то, что-нибудь",
+   "Quer alguma coisa? — Хочешь чего-нибудь?"
+  ],
+  [
+   "longe",
+   "далеко",
+   "A praia é longe? — Пляж далеко?"
+  ],
+  [
+   "Bora!",
+   "Погнали! Пошли! (разг.)",
+   "Bora tomar um açaí? — Пошли съедим асаи?"
+  ],
+  [
+   "na verdade",
+   "на самом деле",
+   "Na verdade, eu sou da Rússia. — Вообще-то я из России."
+  ],
+  [
+   "cada",
+   "каждый",
+   "Cada um paga o seu. — Каждый платит за себя."
+  ],
+  [
+   "Não tem problema.",
+   "Ничего страшного. Без проблем.",
+   "— Desculpa o atraso. — *Não tem problema*. — Извини за опоздание. — Ничего страшного.\n— Posso pagar amanhã? — *Não tem problema*. — Можно заплатить завтра? — Без проблем."
+  ],
+  [
+   "depois de amanhã",
+   "послезавтра",
+   "Volto depois de amanhã. — Вернусь послезавтра."
+  ],
+  [
+   "tão",
+   "так, настолько",
+   "Você fala tão rápido! — Ты так быстро говоришь!"
+  ],
+  [
+   "Cuidado!",
+   "Осторожно!",
+   "Cuidado com o degrau! — Осторожно, ступенька!"
+  ],
+  [
+   "tipo",
+   "типа, вроде (разг.)",
+   "Foi tipo um sonho. — Это было типа как сон."
+  ],
+  [
+   "O que significa …?",
+   "Что значит …?",
+   "O que significa «saudade»? — Что значит «saudade»?"
+  ],
+  [
+   "em frente",
+   "прямо, вперёд; напротив",
+   "Siga *em frente*. — Идите прямо.\nO banco fica *em frente* ao hotel. — Банк напротив гостиницы."
+  ],
+  [
+   "Pode deixar!",
+   "Без проблем, сделаю! (разг.)",
+   "— Me liga amanhã? — Pode deixar! — Позвонишь завтра? — Не вопрос!"
+  ],
+  [
+   "de vez em quando",
+   "время от времени",
+   "De vez em quando eu vou ao cinema. — Время от времени я хожу в кино."
+  ],
+  [
+   "pelo menos",
+   "по крайней мере, хотя бы",
+   "Pelo menos não choveu. — Хотя бы дождя не было."
+  ],
+  [
+   "bastante",
+   "довольно, достаточно; много",
+   "Ela fala *bastante* bem. — Она довольно хорошо говорит.\nJá temos comida *bastante*. — Еды у нас достаточно.\nComi *bastante*. — Я много съел."
+  ],
+  [
+   "Calma!",
+   "Спокойно! Тише!",
+   "Calma, vai dar tudo certo! — Спокойно, всё будет хорошо!"
+  ],
+  [
+   "semana que vem",
+   "на следующей неделе",
+   "A gente se vê semana que vem. — Увидимся на следующей неделе."
+  ],
+  [
+   "Mais ou menos.",
+   "Так себе. Более-менее.",
+   "— Tudo bem? — Mais ou menos. — Как дела? — Так себе."
+  ],
+  [
+   "lá fora",
+   "снаружи, на улице",
+   "Está chovendo lá fora. — На улице дождь."
+  ],
+  [
+   "aquilo",
+   "то (вон то)",
+   "O que é aquilo? — Что это там такое?"
+  ],
+  [
+   "de repente",
+   "вдруг; (разг.) может быть",
+   "*De repente* começou a chover. — Вдруг пошёл дождь.\n*De repente* eu vou. — Может, и пойду."
+  ],
+  [
+   "Peraí!",
+   "Погоди! (разг., = espera aí)",
+   "Peraí, já vou! — Погоди, иду!"
+  ],
+  [
+   "finalmente",
+   "наконец",
+   "Finalmente sexta-feira! — Наконец-то пятница!"
+  ],
+  [
+   "Quantos anos você tem?",
+   "Сколько тебе лет?",
+   "Quantos anos você tem? — Tenho trinta. — Сколько тебе лет? — Тридцать."
+  ],
+  [
+   "Pois é.",
+   "Вот именно. Ну да. (разг.)",
+   "— Tá caro, né? — Pois é. — Дорого, да? — Ну да."
+  ],
+  [
+   "faz … (tempo)",
+   "… назад; уже (сколько-то времени)",
+   "Moro aqui *faz* dois anos. — Я живу здесь уже два года.\nCheguei *faz* uma semana. — Я приехал неделю назад."
+  ],
+  [
+   "Boa viagem!",
+   "Счастливого пути!",
+   "Tchau, boa viagem! — Пока, счастливого пути!"
+  ],
+  [
+   "tô / tá",
+   "разговорное estou / está",
+   "*Tô* cansado. — Я устал.\n*Tá* bom? — Ладно?"
+  ],
+  [
+   "É mesmo?",
+   "Правда? Да ну?",
+   "— Ele vai casar. — É mesmo? — Он женится. — Да ну?"
+  ],
+  [
+   "pra",
+   "разговорное para (в, на; для)",
+   "Vou *pra* casa. — Я домой.\nVamos *pra* praia! — Поехали на пляж!\nIsso é *pra* você. — Это для тебя."
+  ],
+  [
+   "Já volto.",
+   "Сейчас вернусь.",
+   "Espera aqui, já volto. — Подожди тут, сейчас вернусь."
+  ],
+  [
+   "mesmo assim",
+   "всё равно, тем не менее",
+   "Estava chovendo, mas mesmo assim a gente saiu. — Шёл дождь, но мы всё равно пошли."
+  ],
+  [
+   "Fica à vontade.",
+   "Будь как дома. Не стесняйся.",
+   "Entra, *fica à vontade*! — Заходи, будь как дома!\n*Fica à vontade* para perguntar. — Не стесняйся спрашивать."
+  ],
+  [
+   "Ainda bem!",
+   "Слава богу! Хорошо, что так!",
+   "Ainda bem que você chegou! — Хорошо, что ты пришёл!"
+  ],
+  [
+   "Tenho que ir.",
+   "Мне пора.",
+   "Já é tarde, tenho que ir. — Уже поздно, мне пора."
+  ],
+  [
+   "Chega!",
+   "Хватит!",
+   "Chega de trabalho por hoje! — Хватит на сегодня работы!"
+  ],
+  [
+   "agora mesmo",
+   "прямо сейчас",
+   "Vou fazer agora mesmo. — Сделаю прямо сейчас."
+  ],
+  [
+   "Fala sério!",
+   "Да ладно! Не может быть! (разг.)",
+   "Fala sério, você ganhou? — Да ладно, ты выиграл?"
+  ],
+  [
+   "Deixa pra lá.",
+   "Забей. Неважно.",
+   "Deixa pra lá, não é importante. — Забей, это неважно."
+  ]
+ ],
+ "group": "🇧🇷 Португальский (Бразилия) · A1–A2",
+ "reverse": true,
+ "new_per_day": 10
+}

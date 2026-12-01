@@ -1,0 +1,762 @@
+{
+ "order": 4,
+ "lang": "pt-BR",
+ "emoji": "🎨",
+ "name": "Прилагательные · PT-BR",
+ "description": "150 частых прилагательных A1–A2, включая цвета и вкусы. Где форма меняется по роду — даны обе (bonito / bonita). Антонимы (bom/ruim, caro/barato, pesado/leve…) разведены по разным дням: если учить пару одновременно, слова путаются. Ложные друзья (bravo, educado) помечены. Под ответом — примеры из живой бразильской речи: на каждое значение и каждую форму.",
+ "cards": [
+  [
+   "bom / boa",
+   "хороший",
+   "O filme é muito *bom*. — Фильм очень хороший.\nA comida aqui é *boa*. — Еда здесь хорошая."
+  ],
+  [
+   "grande",
+   "большой",
+   "A casa é grande. — Дом большой."
+  ],
+  [
+   "bonito / bonita",
+   "красивый",
+   "Que dia *bonito*! — Какой красивый день!\nA sua casa é *bonita*. — У тебя красивый дом."
+  ],
+  [
+   "novo / nova",
+   "новый",
+   "Comprei um celular *novo*. — Я купил новый телефон.\nEssa camisa é *nova*? — Это новая рубашка?"
+  ],
+  [
+   "caro / cara",
+   "дорогой (о цене)",
+   "Esse restaurante é *caro*. — Этот ресторан дорогой.\nA vida aqui é *cara*. — Жизнь здесь дорогая."
+  ],
+  [
+   "cansado / cansada",
+   "уставший",
+   "Ele está *cansado*. — Он устал.\nEstou muito *cansada*. — Я очень устала."
+  ],
+  [
+   "ruim",
+   "плохой",
+   "O tempo está ruim. — Погода плохая."
+  ],
+  [
+   "fácil",
+   "лёгкий, простой",
+   "O português é *fácil*? — Португальский лёгкий?\nAs perguntas foram *fáceis*. — Вопросы были лёгкими."
+  ],
+  [
+   "pequeno / pequena",
+   "маленький",
+   "O quarto é *pequeno*. — Комната маленькая.\nA cidade é *pequena*. — Город маленький."
+  ],
+  [
+   "quente",
+   "горячий; жаркий",
+   "O café está *quente*. — Кофе горячий.\nO verão aqui é muito *quente*. — Лето здесь очень жаркое."
+  ],
+  [
+   "feliz",
+   "счастливый",
+   "Estou feliz! — Я счастлив!"
+  ],
+  [
+   "velho / velha",
+   "старый",
+   "O carro é *velho*. — Машина старая.\nA casa é muito *velha*. — Дом очень старый."
+  ],
+  [
+   "barato / barata",
+   "дешёвый",
+   "O hotel é *barato*. — Гостиница дешёвая.\nA comida aqui é *barata*. — Еда здесь дешёвая."
+  ],
+  [
+   "legal",
+   "классный, клёвый (разг.)",
+   "Que *legal*! — Как здорово!\nOs meus vizinhos são *legais*. — Мои соседи классные."
+  ],
+  [
+   "difícil",
+   "трудный",
+   "A prova foi *difícil*. — Экзамен был трудным.\nEssas palavras são *difíceis*. — Эти слова трудные."
+  ],
+  [
+   "frio / fria",
+   "холодный",
+   "Hoje está *frio*. — Сегодня холодно.\nA água está *fria*. — Вода холодная."
+  ],
+  [
+   "ocupado / ocupada",
+   "занятой",
+   "Hoje estou *ocupado*. — Сегодня я занят.\nA minha mãe está *ocupada*. — Мама занята."
+  ],
+  [
+   "triste",
+   "грустный",
+   "Por que você está triste? — Почему ты грустишь?"
+  ],
+  [
+   "alto / alta",
+   "высокий; громкий",
+   "Ele é muito *alto*. — Он очень высокий.\nA música está *alta*. — Музыка громкая."
+  ],
+  [
+   "feio / feia",
+   "некрасивый, уродливый",
+   "O prédio é *feio*. — Здание некрасивое.\nQue roupa *feia*! — Какая уродливая одежда!"
+  ],
+  [
+   "gostoso / gostosa",
+   "вкусный (разг.)",
+   "O bolo é *gostoso*. — Торт вкусный.\nA comida está *gostosa*! — Еда вкусная! · о человеке значит «сексуальный» — осторожно"
+  ],
+  [
+   "rápido / rápida",
+   "быстрый",
+   "O metrô é *rápido*. — Метро быстрое.\nA internet aqui é *rápida*. — Интернет здесь быстрый."
+  ],
+  [
+   "livre",
+   "свободный",
+   "Você está livre hoje? — Ты сегодня свободен?"
+  ],
+  [
+   "simpático / simpática",
+   "приятный, милый (о человеке)",
+   "O garçom é *simpático*. — Официант приятный.\nEla é muito *simpática*. — Она очень приятная."
+  ],
+  [
+   "baixo / baixa",
+   "низкий, невысокий; тихий",
+   "Fala mais *baixo*! — Говори тише!\nEla é *baixa*. — Она невысокая."
+  ],
+  [
+   "cheio / cheia",
+   "полный, заполненный",
+   "O ônibus está *cheio*. — Автобус битком.\nA garrafa está *cheia*. — Бутылка полная."
+  ],
+  [
+   "importante",
+   "важный",
+   "É muito importante. — Это очень важно."
+  ],
+  [
+   "certo / certa",
+   "правильный; верный",
+   "Você está *certo*. — Ты прав.\nEssa é a resposta *certa*. — Это правильный ответ."
+  ],
+  [
+   "lento / lenta",
+   "медленный",
+   "O ônibus é *lento*. — Автобус медленный.\nA internet está *lenta*. — Интернет медленный."
+  ],
+  [
+   "forte",
+   "сильный; крепкий (кофе)",
+   "O café está *forte*. — Кофе крепкий.\nEle é muito *forte*. — Он очень сильный."
+  ],
+  [
+   "chato / chata",
+   "скучный; надоедливый (разг.)",
+   "Que *chato*! — Какая досада!\nO filme é *chato*. — Фильм скучный.\nA minha vizinha é muito *chata*. — Моя соседка очень надоедливая."
+  ],
+  [
+   "limpo / limpa",
+   "чистый",
+   "O quarto está *limpo*. — В комнате чисто.\nA casa está *limpa*. — В доме чисто."
+  ],
+  [
+   "vazio / vazia",
+   "пустой",
+   "O copo está *vazio*. — Стакан пустой.\nA rua está *vazia*. — Улица пустая."
+  ],
+  [
+   "rico / rica",
+   "богатый",
+   "Ele é *rico*. — Он богатый.\nA família dela é *rica*. — Её семья богатая."
+  ],
+  [
+   "doente",
+   "больной",
+   "Estou doente hoje. — Я сегодня болею."
+  ],
+  [
+   "errado / errada",
+   "неправильный, ошибочный",
+   "Número *errado*. — Неправильный номер.\nA resposta está *errada*. — Ответ неправильный."
+  ],
+  [
+   "engraçado / engraçada",
+   "смешной",
+   "O filme é *engraçado*. — Фильм смешной.\nEla é muito *engraçada*. — Она очень смешная."
+  ],
+  [
+   "fraco / fraca",
+   "слабый",
+   "O sinal está *fraco*. — Сигнал слабый.\nEssa cerveja é *fraca*. — Это пиво слабое."
+  ],
+  [
+   "aberto / aberta",
+   "открытый",
+   "O banco está *aberto*. — Банк открыт.\nA farmácia está *aberta*. — Аптека открыта."
+  ],
+  [
+   "sujo / suja",
+   "грязный",
+   "O carro está *sujo*. — Машина грязная.\nA roupa está *suja*. — Одежда грязная."
+  ],
+  [
+   "jovem",
+   "молодой",
+   "Ela é muito jovem. — Она очень молодая."
+  ],
+  [
+   "pobre",
+   "бедный",
+   "O bairro é pobre. — Район бедный."
+  ],
+  [
+   "primeiro / primeira",
+   "первый",
+   "Ele é o *primeiro* da fila. — Он первый в очереди.\nÉ a minha *primeira* vez no Brasil. — Я впервые в Бразилии."
+  ],
+  [
+   "magro / magra",
+   "худой",
+   "Ele está mais *magro*. — Он похудел.\nEla é muito *magra*. — Она очень худая."
+  ],
+  [
+   "fechado / fechada",
+   "закрытый",
+   "O banco está *fechado*. — Банк закрыт.\nA porta está *fechada*. — Дверь закрыта."
+  ],
+  [
+   "pronto / pronta",
+   "готовый",
+   "O jantar está *pronto*. — Ужин готов.\nVocê está *pronta*? — Ты готова?"
+  ],
+  [
+   "diferente",
+   "другой, непохожий",
+   "Aqui é tudo diferente. — Здесь всё по-другому."
+  ],
+  [
+   "próximo / próxima",
+   "следующий",
+   "O *próximo* ônibus sai às dez. — Следующий автобус уходит в десять.\nAté a *próxima* semana! — До следующей недели!"
+  ],
+  [
+   "gordo / gorda",
+   "толстый",
+   "O gato está *gordo*. — Кот толстый.\nA minha cachorra está *gorda*. — Моя собака толстая."
+  ],
+  [
+   "último / última",
+   "последний",
+   "O *último* ônibus sai à meia-noite. — Последний автобус уходит в полночь.\nÉ a *última* vez! — Это в последний раз!"
+  ],
+  [
+   "melhor",
+   "лучше; лучший",
+   "Você é o *melhor*! — Ты лучший!\nHoje estou *melhor*. — Сегодня мне лучше."
+  ],
+  [
+   "outro / outra",
+   "другой (ещё один)",
+   "Quero *outro* café. — Хочу ещё кофе. · «diferente» — непохожий\nVamos para *outra* praia. — Пойдём на другой пляж."
+  ],
+  [
+   "mesmo / mesma",
+   "тот же самый",
+   "Temos o *mesmo* nome. — У нас одно и то же имя.\nMoramos na *mesma* rua. — Мы живём на одной улице."
+  ],
+  [
+   "todo / toda",
+   "весь; каждый (todo dia)",
+   "Choveu o dia *todo*. — Весь день шёл дождь.\nTrabalho *todo* dia. — Я работаю каждый день.\n*Toda* semana vou à praia. — Каждую неделю я хожу на пляж."
+  ],
+  [
+   "ótimo / ótima",
+   "отличный",
+   "O hotel é *ótimo*. — Гостиница отличная.\n*Ótima* ideia! — Отличная идея!"
+  ],
+  [
+   "lindo / linda",
+   "прекрасный, очень красивый",
+   "Que dia *lindo*! — Какой чудесный день!\nQue praia *linda*! — Какой чудесный пляж!"
+  ],
+  [
+   "bravo / brava",
+   "злой, сердитый",
+   "O chefe está *bravo*. — Начальник злится. · не «храбрый»!\nA minha mãe ficou *brava*. — Мама рассердилась."
+  ],
+  [
+   "sozinho / sozinha",
+   "один, в одиночестве",
+   "Moro *sozinho*. — Я живу один.\nEla viaja *sozinha*. — Она путешествует одна."
+  ],
+  [
+   "preto / preta",
+   "чёрный",
+   "Café *preto*, sem açúcar. — Чёрный кофе без сахара.\nComprei uma bolsa *preta*. — Я купил чёрную сумку."
+  ],
+  [
+   "tranquilo / tranquila",
+   "спокойный, тихий (о месте); «Tranquilo!» — без проблем",
+   "A praia está *tranquila* hoje. — Сегодня на пляже спокойно.\n— Pode ser amanhã? — *Tranquilo*! — Можно завтра? — Без проблем!"
+  ],
+  [
+   "casado / casada",
+   "женатый, замужняя",
+   "Você é *casado*? — Ты женат?\nEla é *casada*. — Она замужем."
+  ],
+  [
+   "pior",
+   "хуже; худший",
+   "Hoje foi o *pior* dia da semana. — Сегодня был худший день недели.\nHoje está *pior* que ontem. — Сегодня хуже, чем вчера."
+  ],
+  [
+   "branco / branca",
+   "белый",
+   "Arroz *branco*. — Белый рис.\nA casa é *branca*. — Дом белый."
+  ],
+  [
+   "curto / curta",
+   "короткий",
+   "O cabelo dela é *curto*. — У неё короткие волосы.\nA viagem foi *curta*. — Поездка была короткой."
+  ],
+  [
+   "seguro / segura",
+   "безопасный; уверенный",
+   "O bairro é *seguro*? — Район безопасный?\nEla é muito *segura*. — Она очень уверенная в себе."
+  ],
+  [
+   "interessante",
+   "интересный",
+   "Que interessante! — Как интересно!"
+  ],
+  [
+   "doce",
+   "сладкий",
+   "O bolo está muito doce. — Торт очень сладкий."
+  ],
+  [
+   "vermelho / vermelha",
+   "красный",
+   "O sinal está *vermelho*. — Горит красный.\nComprei uma camisa *vermelha*. — Я купил красную рубашку."
+  ],
+  [
+   "nervoso / nervosa",
+   "нервный; на нервах",
+   "Ele é muito *nervoso*. — Он очень нервный.\nEstou *nervosa* com a prova. — Я нервничаю из-за экзамена."
+  ],
+  [
+   "pesado / pesada",
+   "тяжёлый",
+   "Esse livro é *pesado*. — Эта книга тяжёлая.\nA mala está *pesada*. — Чемодан тяжёлый."
+  ],
+  [
+   "perigoso / perigosa",
+   "опасный",
+   "É *perigoso* andar sozinho à noite. — Опасно ходить одному ночью.\nEssa rua é *perigosa*. — Эта улица опасная."
+  ],
+  [
+   "solteiro / solteira",
+   "холостой, незамужняя",
+   "Ele é *solteiro*. — Он холост.\nEla está *solteira*. — Она свободна (не в отношениях)."
+  ],
+  [
+   "inteligente",
+   "умный",
+   "Ele é muito inteligente. — Он очень умный."
+  ],
+  [
+   "gelado / gelada",
+   "ледяной, холодненький (о напитке)",
+   "O mar está *gelado*. — Море ледяное.\nUma água *gelada*, por favor. — Холодной воды, пожалуйста."
+  ],
+  [
+   "azul",
+   "синий, голубой",
+   "O céu está *azul*. — Небо голубое.\nComprei uma caneta *azul*. — Я купил синюю ручку.\nEla tem olhos *azuis*. — У неё голубые глаза."
+  ],
+  [
+   "comprido / comprida",
+   "длинный",
+   "O vestido é *comprido*. — Платье длинное.\nA fila está *comprida*. — Очередь длинная."
+  ],
+  [
+   "calmo / calma",
+   "спокойный, невозмутимый (о человеке)",
+   "Fica *calmo*! — Успокойся!\nEla é muito *calma*. — Она очень спокойная."
+  ],
+  [
+   "claro / clara",
+   "светлый; ясный; «Claro!» — конечно",
+   "O quarto é bem *claro*. — Комната очень светлая.\nA explicação foi *clara*. — Объяснение было ясным.\n— Posso entrar? — *Claro*! — Можно войти? — Конечно!"
+  ],
+  [
+   "salgado / salgada",
+   "солёный",
+   "O queijo é *salgado*. — Сыр солёный.\nA sopa está *salgada*. — Суп пересолен."
+  ],
+  [
+   "educado / educada",
+   "вежливый, воспитанный",
+   "Que menino *educado*! — Какой вежливый мальчик! · не «образованный»!\nA sua filha é muito *educada*. — Твоя дочь очень воспитанная."
+  ],
+  [
+   "verde",
+   "зелёный; незрелый",
+   "A banana ainda está *verde*. — Банан ещё зелёный.\nO carro dele é *verde*. — У него зелёная машина."
+  ],
+  [
+   "preocupado / preocupada",
+   "обеспокоенный",
+   "Estou *preocupado* com você. — Я за тебя волнуюсь.\nEla está *preocupada* com a prova. — Она переживает из-за экзамена."
+  ],
+  [
+   "leve",
+   "лёгкий (по весу); лёгкий (о еде)",
+   "Quero algo *leve* para o jantar. — Хочу на ужин что-нибудь лёгкое. · «fácil» — простой\nA mala está *leve*. — Чемодан лёгкий."
+  ],
+  [
+   "incrível",
+   "невероятный, потрясающий",
+   "A vista é *incrível*! — Вид потрясающий!\nAs praias são *incríveis*. — Пляжи потрясающие."
+  ],
+  [
+   "fresco / fresca",
+   "свежий; прохладный",
+   "O peixe está *fresco*? — Рыба свежая?\nA noite está *fresca*. — Вечер прохладный."
+  ],
+  [
+   "escuro / escura",
+   "тёмный",
+   "Está *escuro* lá fora. — На улице темно.\nA rua é *escura*. — Улица тёмная."
+  ],
+  [
+   "divertido / divertida",
+   "весёлый, забавный (о занятии)",
+   "O jogo é *divertido*. — Игра весёлая.\nA festa foi *divertida*. — Вечеринка была весёлой."
+  ],
+  [
+   "amarelo / amarela",
+   "жёлтый",
+   "O táxi é *amarelo*. — Такси жёлтое.\nA camisa da seleção é *amarela*. — Футболка сборной жёлтая."
+  ],
+  [
+   "possível",
+   "возможный",
+   "É *possível* pagar depois? — Можно заплатить потом?\nTemos duas opções *possíveis*. — У нас есть два возможных варианта."
+  ],
+  [
+   "apertado / apertada",
+   "тесный; «estar apertado» — хотеть в туалет",
+   "Essa calça está *apertada*. — Эти брюки тесные.\nEstou *apertado*! Cadê o banheiro? — Хочу в туалет! Где он?"
+  ],
+  [
+   "horrível",
+   "ужасный",
+   "O trânsito está *horrível*. — Пробки ужасные.\nAs fotos ficaram *horríveis*. — Фото получились ужасными."
+  ],
+  [
+   "animado / animada",
+   "в предвкушении, воодушевлённый; оживлённый",
+   "Estou *animado* para a viagem! — Жду не дождусь поездки!\nA festa está bem *animada*. — Вечеринка очень оживлённая."
+  ],
+  [
+   "sério / séria",
+   "серьёзный; «Sério?» — Серьёзно?",
+   "Ele é muito *sério*. — Он очень серьёзный.\nA situação é *séria*. — Ситуация серьёзная.\n— Vou morar no Brasil. — *Sério*? — Я переезжаю в Бразилию. — Серьёзно?"
+  ],
+  [
+   "estranho / estranha",
+   "странный; незнакомый",
+   "Que *estranho*! — Как странно!\nUma pessoa *estranha* me ligou. — Мне позвонил незнакомый человек."
+  ],
+  [
+   "molhado / molhada",
+   "мокрый",
+   "O chão está *molhado*. — Пол мокрый.\nA roupa ainda está *molhada*. — Одежда ещё мокрая."
+  ],
+  [
+   "confortável",
+   "удобный",
+   "O sofá é muito *confortável*. — Диван очень удобный.\nEsses sapatos são *confortáveis*. — Эти туфли удобные."
+  ],
+  [
+   "atrasado / atrasada",
+   "опаздывающий; задерживающийся",
+   "Estou *atrasado*! — Я опаздываю!\nA entrega está *atrasada*. — Доставка задерживается."
+  ],
+  [
+   "enorme",
+   "огромный",
+   "A cidade é enorme. — Город огромный."
+  ],
+  [
+   "cansativo / cansativa",
+   "утомительный",
+   "O trabalho é *cansativo*. — Работа утомительная.\nA viagem foi *cansativa*. — Поездка была утомительной. · «cansado» — уставший"
+  ],
+  [
+   "famoso / famosa",
+   "известный, знаменитый",
+   "Esse restaurante é *famoso*. — Этот ресторан знаменит.\nEla é uma cantora *famosa*. — Она известная певица."
+  ],
+  [
+   "cinza",
+   "серый",
+   "O céu está cinza hoje. — Сегодня небо серое."
+  ],
+  [
+   "perfeito / perfeita",
+   "идеальный",
+   "*Perfeito*! — Отлично! (Идеально!)\nA vida não é *perfeita*. — Жизнь не идеальна."
+  ],
+  [
+   "amargo / amarga",
+   "горький",
+   "Esse café está *amargo*. — Этот кофе горький.\nEssa laranja está *amarga*. — Этот апельсин горький."
+  ],
+  [
+   "gentil",
+   "любезный, добрый",
+   "Muito *gentil* da sua parte. — Очень любезно с вашей стороны.\nEles são muito *gentis*. — Они очень добрые."
+  ],
+  [
+   "largo / larga",
+   "широкий",
+   "O rio é *largo*. — Река широкая.\nA avenida é *larga*. — Проспект широкий."
+  ],
+  [
+   "contente",
+   "довольный, радостный",
+   "Fiquei contente com a notícia. — Я обрадовался новости."
+  ],
+  [
+   "louco / louca",
+   "сумасшедший; «tô louco para…» — до смерти хочу",
+   "Tô *louco* para ir à praia. — Ужасно хочу на пляж.\nEssa mulher é *louca*! — Эта женщина сумасшедшая!"
+  ],
+  [
+   "normal",
+   "обычный, нормальный",
+   "É *normal* aqui. — Здесь это нормально.\nSomos pessoas *normais*. — Мы обычные люди."
+  ],
+  [
+   "quebrado / quebrada",
+   "сломанный; «estou quebrado» — я на мели",
+   "O celular está *quebrado*. — Телефон сломан.\nA cadeira está *quebrada*. — Стул сломан.\nEstou *quebrado* até o fim do mês. — Я на мели до конца месяца."
+  ],
+  [
+   "especial",
+   "особенный",
+   "Hoje é um dia *especial*. — Сегодня особенный день.\nVocês são pessoas *especiais*. — Вы особенные люди."
+  ],
+  [
+   "mole",
+   "мягкий, вялый",
+   "O pão está *mole*. — Хлеб мягкий.\nHoje estou *mole*. — Сегодня я какой-то вялый."
+  ],
+  [
+   "rosa",
+   "розовый",
+   "Ela usa uma blusa rosa. — Она в розовой блузке."
+  ],
+  [
+   "bêbado / bêbada",
+   "пьяный",
+   "Ele estava *bêbado*. — Он был пьян.\nEla ficou *bêbada* na festa. — Она напилась на вечеринке."
+  ],
+  [
+   "antigo / antiga",
+   "старинный; бывший",
+   "É uma igreja *antiga*. — Это старинная церковь.\nO meu *antigo* chefe mora aqui. — Мой бывший начальник живёт здесь."
+  ],
+  [
+   "picante",
+   "острый (о еде)",
+   "Essa comida é picante? — Эта еда острая?"
+  ],
+  [
+   "junto / junta",
+   "вместе (juntos)",
+   "Vamos *juntos*? — Пойдём вместе?\nA gente mora *junto*. — Мы живём вместе.\nA família está toda *junta*. — Вся семья в сборе."
+  ],
+  [
+   "estreito / estreita",
+   "узкий",
+   "O corredor é *estreito*. — Коридор узкий.\nA rua é muito *estreita*. — Улица очень узкая."
+  ],
+  [
+   "útil",
+   "полезный",
+   "Esse aplicativo é muito *útil*. — Это приложение очень полезное.\nEssas dicas são *úteis*. — Эти советы полезные."
+  ],
+  [
+   "moderno / moderna",
+   "современный",
+   "O prédio é *moderno*. — Здание современное.\nA cozinha é *moderna*. — Кухня современная."
+  ],
+  [
+   "grátis",
+   "бесплатный",
+   "A entrada é grátis. — Вход бесплатный."
+  ],
+  [
+   "duro / dura",
+   "твёрдый, жёсткий",
+   "O pão está *duro*. — Хлеб твёрдый.\nA carne está *dura*. — Мясо жёсткое."
+  ],
+  [
+   "marrom",
+   "коричневый",
+   "O sofá é marrom. — Диван коричневый."
+  ],
+  [
+   "bem-vindo / bem-vinda",
+   "желанный; «Bem-vindo!» — добро пожаловать!",
+   "Você é sempre *bem-vindo* aqui. — Тебе здесь всегда рады.\n*Bem-vinda* ao Brasil! — Добро пожаловать в Бразилию!"
+  ],
+  [
+   "seco / seca",
+   "сухой",
+   "O ar está muito *seco*. — Воздух очень сухой.\nA roupa já está *seca*. — Одежда уже сухая."
+  ],
+  [
+   "impossível",
+   "невозможный",
+   "É *impossível* dormir com esse barulho. — Невозможно спать при таком шуме.\nEsses horários são *impossíveis*. — Такое расписание невозможно."
+  ],
+  [
+   "esperto / esperta",
+   "сообразительный; хитрый",
+   "Que menina *esperta*! — Какая смышлёная девочка!\nEle é *esperto*, cuidado com ele. — Он хитрый, будь с ним осторожен."
+  ],
+  [
+   "barulhento / barulhenta",
+   "шумный",
+   "O vizinho é *barulhento*. — Сосед шумный.\nA rua é muito *barulhenta*. — Улица очень шумная."
+  ],
+  [
+   "preferido / preferida",
+   "любимый",
+   "Esse é o meu filme *preferido*. — Это мой любимый фильм.\nQual é a sua comida *preferida*? — Какая твоя любимая еда?"
+  ],
+  [
+   "maduro / madura",
+   "спелый; зрелый",
+   "A manga está *madura*. — Манго спелое.\nEle é muito *maduro* para a idade. — Он очень зрелый для своего возраста."
+  ],
+  [
+   "fofo / fofa",
+   "милый, няшный (разг.)",
+   "Que cachorro *fofo*! — Какая милая собака!\nA sua filha é muito *fofa*. — Твоя дочка такая милая."
+  ],
+  [
+   "comum",
+   "обычный, распространённый",
+   "Esse nome é muito *comum*. — Это очень распространённое имя.\nHoje é um dia *comum*. — Сегодня обычный день."
+  ],
+  [
+   "principal",
+   "главный",
+   "A rua *principal* fica ali. — Главная улица вон там.\nQuais são as *principais* cidades do Brasil? — Какие главные города Бразилии?"
+  ],
+  [
+   "laranja",
+   "оранжевый",
+   "A parede é laranja. — Стена оранжевая."
+  ],
+  [
+   "morno / morna",
+   "тёплый, чуть тёплый",
+   "O café está *morno*. — Кофе чуть тёплый.\nA água está *morna*. — Вода тёплая."
+  ],
+  [
+   "necessário / necessária",
+   "необходимый, нужный",
+   "Não é *necessário*. — Не нужно.\nA vacina é *necessária*? — Прививка нужна?"
+  ],
+  [
+   "machucado / machucada",
+   "ушибленный, поранившийся",
+   "Você está *machucado*? — Ты ушибся?\nA perna dela está *machucada*. — У неё повреждена нога."
+  ],
+  [
+   "burro / burra",
+   "глупый, тупой (разг., грубовато)",
+   "Ele não é *burro*. — Он не глупый.\nQue pergunta *burra*! — Какой дурацкий вопрос!"
+  ],
+  [
+   "único / única",
+   "единственный; уникальный",
+   "É a *única* opção. — Это единственный вариант.\nEsse lugar é *único*. — Это место уникальное."
+  ],
+  [
+   "acordado / acordada",
+   "не спящий, проснувшийся",
+   "Você ainda está *acordado*? — Ты ещё не спишь?\nEla já está *acordada*. — Она уже проснулась."
+  ],
+  [
+   "silencioso / silenciosa",
+   "тихий (без шума)",
+   "O bairro é *silencioso*. — Район тихий.\nA casa está *silenciosa*. — В доме тихо."
+  ],
+  [
+   "macio / macia",
+   "мягкий (на ощупь)",
+   "O travesseiro é *macio*. — Подушка мягкая.\nA toalha é *macia*. — Полотенце мягкое."
+  ],
+  [
+   "azedo / azeda",
+   "кислый",
+   "O leite está *azedo*. — Молоко прокисло.\nEssa fruta é *azeda*. — Этот фрукт кислый."
+  ],
+  [
+   "saudável",
+   "здоровый (полезный для здоровья)",
+   "Quero comer algo *saudável*. — Хочу съесть что-нибудь полезное.\nAs frutas são *saudáveis*. — Фрукты полезны для здоровья."
+  ],
+  [
+   "péssimo / péssima",
+   "ужасный, хуже некуда",
+   "O serviço foi *péssimo*. — Обслуживание было ужасным.\nA comida estava *péssima*. — Еда была ужасная."
+  ],
+  [
+   "grávida",
+   "беременная",
+   "Ela está grávida. — Она беременна."
+  ],
+  [
+   "cheiroso / cheirosa",
+   "ароматный, хорошо пахнущий",
+   "Que *cheiroso*! — Как вкусно пахнет!\nA casa está *cheirosa*. — В доме хорошо пахнет."
+  ],
+  [
+   "bobo / boba",
+   "глупенький, дурачок",
+   "Deixa de ser *bobo*! — Не глупи!\nQue menina *boba*! — Какая глупенькая девочка!"
+  ],
+  [
+   "longo / longa",
+   "долгий; длинный",
+   "Foi um dia *longo*. — Это был долгий день.\nA saia é *longa*. — Юбка длинная."
+  ],
+  [
+   "maravilhoso / maravilhosa",
+   "чудесный, замечательный",
+   "Que dia *maravilhoso*! — Какой чудесный день!\nA comida estava *maravilhosa*. — Еда была замечательной."
+  ],
+  [
+   "inútil",
+   "бесполезный",
+   "Isso é *inútil*. — Это бесполезно.\nEssas coisas são *inúteis*. — Эти вещи бесполезные."
+  ]
+ ],
+ "group": "🇧🇷 Португальский (Бразилия) · A1–A2",
+ "reverse": true,
+ "new_per_day": 10
+}

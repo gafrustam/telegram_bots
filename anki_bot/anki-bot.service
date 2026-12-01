@@ -1,0 +1,18 @@
+[Unit]
+Description=Telegram bot: spaced-repetition flashcards (anki_bot)
+After=network-online.target postgresql.service
+Wants=network-online.target postgresql.service
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/home/ubuntu/anki_bot
+Environment=PATH=/usr/local/bin:/usr/bin:/bin
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/home/ubuntu/anki_bot/.venv/bin/python /home/ubuntu/anki_bot/bot.py
+# На Restart=always держится самоперезапуск: бот завершает себя, systemd поднимает его с новым кодом
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,19 @@
+[Unit]
+Description=Telegram bot: чат философов
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/home/ubuntu/philo_bot
+# systemd не видит PATH из профиля: перечисли каталоги программ, которые вызывает бот
+Environment=PATH=/home/ubuntu/.local/bin:/usr/local/bin:/usr/bin:/bin
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/home/ubuntu/philo_bot/.venv/bin/python /home/ubuntu/philo_bot/bot.py
+# На Restart=always держится самоперезапуск: бот завершает себя, systemd поднимает его с новым кодом
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,762 @@
+{
+ "order": 2,
+ "lang": "pt-BR",
+ "emoji": "🏠",
+ "name": "Существительные · PT-BR",
+ "description": "150 базовых существительных A1–A2: дом, еда, семья, город, время, дни недели, поездки, тело и здоровье. Каждое — с артиклем (o/a): род в португальском надо запоминать вместе со словом, а исключения вроде o problema, a foto, a mão помечены. Бразильские варианты: ônibus, celular, banheiro, geladeira, cardápio. Под ответом — примеры из живой бразильской речи: на каждое значение и каждую форму.",
+ "cards": [
+  [
+   "a casa",
+   "дом",
+   "Estou em casa. — Я дома."
+  ],
+  [
+   "o dia",
+   "день",
+   "O dia está lindo. — Чудесный день. · «dia» — мужского рода, хоть и на -a"
+  ],
+  [
+   "a água",
+   "вода",
+   "Um copo de água, por favor. — Стакан воды, пожалуйста."
+  ],
+  [
+   "o trabalho",
+   "работа",
+   "Vou para o trabalho de ônibus. — Я езжу на работу на автобусе."
+  ],
+  [
+   "a família",
+   "семья",
+   "A minha família é grande. — У меня большая семья."
+  ],
+  [
+   "o dinheiro",
+   "деньги",
+   "Não tenho dinheiro. — У меня нет денег."
+  ],
+  [
+   "a cidade",
+   "город",
+   "São Paulo é uma cidade enorme. — Сан-Паулу — огромный город."
+  ],
+  [
+   "o pai",
+   "отец, папа",
+   "O meu pai é médico. — Мой отец — врач."
+  ],
+  [
+   "o café",
+   "кофе; кафе",
+   "Um *café*, por favor. — Кофе, пожалуйста. · «cafezinho» — чашечка кофе\nO *café* da esquina é ótimo. — Кафе на углу отличное."
+  ],
+  [
+   "a semana",
+   "неделя",
+   "Trabalho cinco dias por semana. — Я работаю пять дней в неделю."
+  ],
+  [
+   "a pessoa",
+   "человек",
+   "Ela é uma pessoa legal. — Она классный человек. · «pessoa» всегда женского рода"
+  ],
+  [
+   "a rua",
+   "улица",
+   "Eu moro nesta rua. — Я живу на этой улице."
+  ],
+  [
+   "o amigo / a amiga",
+   "друг / подруга",
+   "Ele é meu *amigo*. — Он мой друг.\nEla é minha *amiga*. — Она моя подруга."
+  ],
+  [
+   "a noite",
+   "ночь; вечер",
+   "Saio à *noite*. — Я выхожу вечером.\nNão dormi a *noite* toda. — Я не спал всю ночь."
+  ],
+  [
+   "a mãe",
+   "мать, мама",
+   "A minha mãe mora em Recife. — Моя мама живёт в Ресифи."
+  ],
+  [
+   "o carro",
+   "машина",
+   "O carro é novo. — Машина новая."
+  ],
+  [
+   "o almoço",
+   "обед",
+   "O almoço é ao meio-dia. — Обед в полдень."
+  ],
+  [
+   "o quarto",
+   "комната, спальня",
+   "O apartamento tem dois *quartos*. — В квартире две спальни.\nO meu *quarto* é pequeno. — Моя комната маленькая."
+  ],
+  [
+   "o filho",
+   "сын",
+   "O filho deles tem cinco anos. — Их сыну пять лет."
+  ],
+  [
+   "o mês",
+   "месяц",
+   "Vou viajar no mês que vem. — В следующем месяце я поеду путешествовать."
+  ],
+  [
+   "a comida",
+   "еда",
+   "A comida brasileira é ótima. — Бразильская еда отличная."
+  ],
+  [
+   "o homem",
+   "мужчина",
+   "Quem é aquele homem? — Кто тот мужчина?"
+  ],
+  [
+   "o ônibus",
+   "автобус",
+   "O ônibus está atrasado. — Автобус опаздывает."
+  ],
+  [
+   "a escola",
+   "школа",
+   "As crianças estão na escola. — Дети в школе."
+  ],
+  [
+   "o pão",
+   "хлеб",
+   "*Pão* com manteiga. — Хлеб с маслом.\nComprei dois *pães*. — Я купил две булки."
+  ],
+  [
+   "o irmão",
+   "брат",
+   "Tenho um irmão mais velho. — У меня есть старший брат."
+  ],
+  [
+   "o café da manhã",
+   "завтрак",
+   "O café da manhã está pronto. — Завтрак готов."
+  ],
+  [
+   "a loja",
+   "магазин (не продуктовый)",
+   "A loja fecha às dez. — Магазин закрывается в десять."
+  ],
+  [
+   "o ano",
+   "год",
+   "Feliz Ano Novo! — С Новым годом!"
+  ],
+  [
+   "a filha",
+   "дочь",
+   "A minha filha estuda inglês. — Моя дочь учит английский."
+  ],
+  [
+   "a cozinha",
+   "кухня",
+   "A cozinha é pequena. — Кухня маленькая."
+  ],
+  [
+   "a mulher",
+   "женщина; жена",
+   "A *mulher* dele é brasileira. — Его жена бразильянка.\nQuem é aquela *mulher*? — Кто та женщина?"
+  ],
+  [
+   "o celular",
+   "мобильный телефон",
+   "O meu celular está sem bateria. — У меня сел телефон."
+  ],
+  [
+   "a carne",
+   "мясо",
+   "Eu não como carne. — Я не ем мясо."
+  ],
+  [
+   "o jantar",
+   "ужин",
+   "O jantar é às oito. — Ужин в восемь."
+  ],
+  [
+   "a praia",
+   "пляж",
+   "Vamos à praia no sábado? — Пойдём на пляж в субботу?"
+  ],
+  [
+   "a hora",
+   "час",
+   "A aula dura uma *hora*. — Урок длится час.\nQue *horas* são? — Который час?"
+  ],
+  [
+   "o mercado",
+   "продуктовый магазин, рынок",
+   "Vou ao *mercado* comprar frutas. — Пойду в магазин за фруктами.\nO *mercado* da cidade é enorme. — Городской рынок огромный."
+  ],
+  [
+   "a irmã",
+   "сестра",
+   "A minha irmã mora sozinha. — Моя сестра живёт одна."
+  ],
+  [
+   "o banheiro",
+   "туалет; ванная",
+   "O *banheiro* é ali. — Туалет вон там.\nO apartamento tem um *banheiro* grande. — В квартире большая ванная."
+  ],
+  [
+   "o frango",
+   "курица (мясо)",
+   "Frango com arroz. — Курица с рисом."
+  ],
+  [
+   "a criança",
+   "ребёнок",
+   "A criança está dormindo. — Ребёнок спит."
+  ],
+  [
+   "o tempo",
+   "время; погода",
+   "Não tenho *tempo*. — У меня нет времени.\nO *tempo* está bom hoje. — Сегодня хорошая погода."
+  ],
+  [
+   "a mesa",
+   "стол",
+   "O jantar está na mesa. — Ужин на столе."
+  ],
+  [
+   "o peixe",
+   "рыба",
+   "Hoje tem peixe no almoço. — Сегодня на обед рыба."
+  ],
+  [
+   "a porta",
+   "дверь",
+   "A porta está aberta. — Дверь открыта."
+  ],
+  [
+   "o suco",
+   "сок",
+   "Um suco de laranja, por favor. — Апельсиновый сок, пожалуйста."
+  ],
+  [
+   "a cama",
+   "кровать",
+   "Vou para a cama. — Я иду спать."
+  ],
+  [
+   "a fruta",
+   "фрукт",
+   "Eu gosto de fruta. — Я люблю фрукты."
+  ],
+  [
+   "o nome",
+   "имя",
+   "Qual é o seu nome? — Как тебя зовут?"
+  ],
+  [
+   "a vida",
+   "жизнь",
+   "A vida é bela. — Жизнь прекрасна."
+  ],
+  [
+   "a coisa",
+   "вещь, штука",
+   "Tenho muitas coisas para fazer. — У меня куча дел."
+  ],
+  [
+   "o país",
+   "страна",
+   "O Brasil é um país enorme. — Бразилия — огромная страна."
+  ],
+  [
+   "a vez",
+   "раз",
+   "Mais uma vez, por favor. — Ещё раз, пожалуйста."
+  ],
+  [
+   "o lugar",
+   "место",
+   "Que lugar lindo! — Какое красивое место!"
+  ],
+  [
+   "a manhã",
+   "утро",
+   "Eu trabalho de manhã. — Я работаю по утрам."
+  ],
+  [
+   "o problema",
+   "проблема",
+   "Sem problema! — Без проблем! · мужского рода, хоть и на -a"
+  ],
+  [
+   "a palavra",
+   "слово",
+   "Não sei essa palavra. — Я не знаю этого слова."
+  ],
+  [
+   "a tarde",
+   "день (после полудня)",
+   "Te ligo à tarde. — Позвоню тебе днём."
+  ],
+  [
+   "o fim de semana",
+   "выходные",
+   "Bom fim de semana! — Хороших выходных!"
+  ],
+  [
+   "a língua",
+   "язык (речь; орган)",
+   "O português é uma *língua* bonita. — Португальский — красивый язык.\nMostra a *língua*! — Покажи язык!"
+  ],
+  [
+   "o apartamento",
+   "квартира",
+   "Moro num apartamento pequeno. — Я живу в маленькой квартире."
+  ],
+  [
+   "a segunda-feira",
+   "понедельник",
+   "Na segunda-feira eu começo. — В понедельник я начинаю. · дни недели — по счёту: «второй день»"
+  ],
+  [
+   "a festa",
+   "праздник, вечеринка",
+   "A *festa* foi ótima. — Вечеринка была отличная.\nO Carnaval é a maior *festa* do Brasil. — Карнавал — самый большой праздник в Бразилии."
+  ],
+  [
+   "o feijão",
+   "фасоль",
+   "Feijoada é feita com feijão preto. — Фейжоаду готовят из чёрной фасоли."
+  ],
+  [
+   "o filme",
+   "фильм",
+   "Vamos ver um filme? — Посмотрим фильм?"
+  ],
+  [
+   "a viagem",
+   "поездка, путешествие",
+   "Boa viagem! — Счастливого пути!"
+  ],
+  [
+   "o médico / a médica",
+   "врач",
+   "Preciso ir ao *médico*. — Мне нужно к врачу.\nEla é uma *médica* muito boa. — Она очень хороший врач."
+  ],
+  [
+   "a roupa",
+   "одежда",
+   "Vou lavar a roupa. — Я постираю одежду."
+  ],
+  [
+   "o leite",
+   "молоко",
+   "Café com leite, por favor. — Кофе с молоком, пожалуйста."
+  ],
+  [
+   "a terça-feira",
+   "вторник",
+   "Toda terça-feira tenho aula. — Каждый вторник у меня занятия."
+  ],
+  [
+   "a chave",
+   "ключ",
+   "Cadê a chave do carro? — Где ключ от машины?"
+  ],
+  [
+   "o namorado / a namorada",
+   "парень / девушка (в отношениях)",
+   "Ela tem *namorado*? — У неё есть парень?\nEssa é a minha *namorada*. — Это моя девушка."
+  ],
+  [
+   "o banco",
+   "банк; скамейка",
+   "O *banco* abre às dez. — Банк открывается в десять.\nVamos sentar naquele *banco*. — Давай сядем на ту скамейку."
+  ],
+  [
+   "o aniversário",
+   "день рождения",
+   "Hoje é meu aniversário! — Сегодня мой день рождения!"
+  ],
+  [
+   "a mão",
+   "рука (кисть)",
+   "Lava as mãos! — Помой руки! · женского рода, хоть и на -o"
+  ],
+  [
+   "a música",
+   "музыка; песня",
+   "Adoro essa *música*! — Обожаю эту песню!\nEu ouço *música* todo dia. — Я слушаю музыку каждый день."
+  ],
+  [
+   "o arroz",
+   "рис",
+   "Arroz com feijão todo dia. — Рис с фасолью каждый день."
+  ],
+  [
+   "o metrô",
+   "метро",
+   "Vou de metrô. — Я поеду на метро."
+  ],
+  [
+   "a quarta-feira",
+   "среда",
+   "A reunião é na quarta-feira. — Совещание в среду."
+  ],
+  [
+   "o presente",
+   "подарок; настоящее (время)",
+   "Comprei um *presente* para você. — Я купил тебе подарок.\nViva o *presente*! — Живи настоящим!"
+  ],
+  [
+   "a cabeça",
+   "голова",
+   "Estou com dor de cabeça. — У меня болит голова."
+  ],
+  [
+   "o livro",
+   "книга",
+   "Esse livro é muito bom. — Эта книга очень хорошая."
+  ],
+  [
+   "a fome",
+   "голод (estar com fome — быть голодным)",
+   "Estou com fome. — Я голоден."
+  ],
+  [
+   "o marido",
+   "муж",
+   "O meu marido é engenheiro. — Мой муж — инженер."
+  ],
+  [
+   "o restaurante",
+   "ресторан",
+   "Conhece um bom restaurante aqui? — Знаешь здесь хороший ресторан?"
+  ],
+  [
+   "a pergunta",
+   "вопрос",
+   "Posso fazer uma pergunta? — Можно задать вопрос?"
+  ],
+  [
+   "o ovo",
+   "яйцо",
+   "Ovo frito com arroz. — Яичница с рисом."
+  ],
+  [
+   "a quinta-feira",
+   "четверг",
+   "Até quinta-feira! — До четверга!"
+  ],
+  [
+   "o avião",
+   "самолёт",
+   "O *avião* sai às seis. — Самолёт вылетает в шесть.\nVejo dois *aviões* no céu. — Я вижу два самолёта в небе."
+  ],
+  [
+   "a cerveja",
+   "пиво",
+   "Uma cerveja bem gelada! — Пиво похолоднее!"
+  ],
+  [
+   "o bairro",
+   "район (города)",
+   "Eu moro num bairro tranquilo. — Я живу в спокойном районе."
+  ],
+  [
+   "a aula",
+   "урок, занятие",
+   "A aula de hoje foi cancelada. — Сегодняшнее занятие отменили."
+  ],
+  [
+   "o cachorro",
+   "собака",
+   "O cachorro está latindo. — Собака лает."
+  ],
+  [
+   "a resposta",
+   "ответ",
+   "Não sei a resposta. — Я не знаю ответа."
+  ],
+  [
+   "o pé",
+   "стопа; нога (ниже щиколотки)",
+   "Vamos a *pé*. — Пойдём пешком.\nEstou com dor no *pé*. — У меня болит нога."
+  ],
+  [
+   "a sexta-feira",
+   "пятница",
+   "Sexta-feira tem festa! — В пятницу вечеринка!"
+  ],
+  [
+   "o mar",
+   "море",
+   "A água do mar está fria. — Вода в море холодная."
+  ],
+  [
+   "a conta",
+   "счёт (в ресторане; банковский)",
+   "Vamos dividir a *conta*? — Разделим счёт?\nAbri uma *conta* no banco. — Я открыл счёт в банке."
+  ],
+  [
+   "o professor / a professora",
+   "учитель, преподаватель",
+   "O *professor* chegou atrasado. — Преподаватель опоздал.\nA *professora* é muito paciente. — Учительница очень терпеливая."
+  ],
+  [
+   "o queijo",
+   "сыр",
+   "Pão de queijo é uma delícia. — Пан-де-кейжу — объедение."
+  ],
+  [
+   "a farmácia",
+   "аптека",
+   "Tem uma farmácia aqui perto? — Здесь рядом есть аптека?"
+  ],
+  [
+   "o sábado",
+   "суббота",
+   "No sábado vou à praia. — В субботу я иду на пляж."
+  ],
+  [
+   "a mala",
+   "чемодан",
+   "A minha mala é azul. — У меня синий чемодан."
+  ],
+  [
+   "o emprego",
+   "работа (место, должность)",
+   "Estou procurando emprego. — Я ищу работу. · «o trabalho» — работа как дело"
+  ],
+  [
+   "a janela",
+   "окно",
+   "Abre a janela, está calor. — Открой окно, жарко."
+  ],
+  [
+   "o domingo",
+   "воскресенье",
+   "Domingo é dia de descanso. — Воскресенье — день отдыха."
+  ],
+  [
+   "o remédio",
+   "лекарство",
+   "Tomei um remédio para dor. — Я принял обезболивающее."
+  ],
+  [
+   "a foto",
+   "фото",
+   "Tira uma foto nossa? — Сфотографируешь нас? · женского рода, хоть и на -o"
+  ],
+  [
+   "o sol",
+   "солнце",
+   "Hoje tem muito sol. — Сегодня очень солнечно."
+  ],
+  [
+   "o copo",
+   "стакан",
+   "Um copo de água, por favor. — Стакан воды, пожалуйста."
+  ],
+  [
+   "a sala",
+   "гостиная; зал, класс",
+   "A TV está na *sala*. — Телевизор в гостиной.\nA *sala* de cinema está vazia. — Кинозал пустой.\nOs alunos estão na *sala*. — Ученики в классе."
+  ],
+  [
+   "o prato",
+   "тарелка; блюдо",
+   "Qual é o *prato* do dia? — Какое блюдо дня?\nLava o *prato*, por favor. — Помой тарелку, пожалуйста."
+  ],
+  [
+   "a passagem",
+   "билет (на самолёт, автобус)",
+   "Comprei a passagem para Salvador. — Я купил билет в Салвадор. · в кино — «o ingresso»"
+  ],
+  [
+   "o cartão",
+   "карта (банковская)",
+   "Aceita *cartão*? — Картой можно?\nTenho dois *cartões*. — У меня две карты."
+  ],
+  [
+   "a chuva",
+   "дождь",
+   "Vai ter chuva amanhã. — Завтра будет дождь."
+  ],
+  [
+   "o mundo",
+   "мир (земной шар)",
+   "Quero viajar pelo mundo. — Хочу путешествовать по миру."
+  ],
+  [
+   "a mensagem",
+   "сообщение",
+   "Recebi sua mensagem. — Я получил твоё сообщение."
+  ],
+  [
+   "o preço",
+   "цена",
+   "Qual é o preço? — Какая цена?"
+  ],
+  [
+   "a sobremesa",
+   "десерт",
+   "O que tem de sobremesa? — Что есть на десерт?"
+  ],
+  [
+   "o avô / a avó",
+   "дедушка / бабушка",
+   "O meu *avô* tem oitenta anos. — Моему дедушке восемьдесят лет.\nA minha *avó* cozinha muito bem. — Моя бабушка отлично готовит."
+  ],
+  [
+   "a perna",
+   "нога (целиком)",
+   "Estou com dor nas pernas. — У меня болят ноги."
+  ],
+  [
+   "o computador",
+   "компьютер",
+   "O computador está travado. — Компьютер завис."
+  ],
+  [
+   "a geladeira",
+   "холодильник",
+   "Tem cerveja na geladeira. — В холодильнике есть пиво."
+  ],
+  [
+   "o açúcar",
+   "сахар",
+   "Sem açúcar, por favor. — Без сахара, пожалуйста."
+  ],
+  [
+   "a saúde",
+   "здоровье",
+   "Saúde! — Будь здоров! (за здоровье!)"
+  ],
+  [
+   "o calor",
+   "жара (estar com calor — жарко)",
+   "Que *calor*! — Какая жара!\nEstou com *calor*. — Мне жарко."
+  ],
+  [
+   "a verdade",
+   "правда",
+   "É verdade? — Это правда?"
+  ],
+  [
+   "o cardápio",
+   "меню",
+   "Me traz o cardápio, por favor. — Принесите меню, пожалуйста."
+  ],
+  [
+   "a padaria",
+   "булочная, пекарня",
+   "Vou na padaria comprar pão. — Схожу в булочную за хлебом."
+  ],
+  [
+   "o olho",
+   "глаз",
+   "Ela tem olhos verdes. — У неё зелёные глаза."
+  ],
+  [
+   "a ideia",
+   "идея",
+   "Boa ideia! — Хорошая идея!"
+  ],
+  [
+   "o endereço",
+   "адрес",
+   "Qual é o seu endereço? — Какой у тебя адрес?"
+  ],
+  [
+   "o gato / a gata",
+   "кот / кошка",
+   "O *gato* dorme o dia todo. — Кот спит весь день.\nA *gata* teve filhotes. — Кошка родила котят."
+  ],
+  [
+   "a cadeira",
+   "стул",
+   "Pega uma cadeira e senta aqui. — Возьми стул и садись сюда."
+  ],
+  [
+   "o dente",
+   "зуб",
+   "Escovo os dentes duas vezes por dia. — Я чищу зубы два раза в день."
+  ],
+  [
+   "a estação",
+   "станция; время года",
+   "Onde fica a *estação* de metrô? — Где станция метро?\nO verão é a minha *estação* preferida. — Лето — моё любимое время года.\nO ano tem quatro *estações*. — В году четыре времени года."
+  ],
+  [
+   "o hotel",
+   "гостиница",
+   "O *hotel* fica perto da praia. — Гостиница рядом с пляжем.\nAqui tem muitos *hotéis*. — Здесь много гостиниц."
+  ],
+  [
+   "a saudade",
+   "тоска (по кому-то), скучание",
+   "Que saudade de você! — Как я по тебе соскучился! · знаменитое непереводимое слово"
+  ],
+  [
+   "o vinho",
+   "вино",
+   "Vinho tinto ou branco? — Красное или белое вино?"
+  ],
+  [
+   "a bolsa",
+   "сумка",
+   "A chave está na bolsa. — Ключ в сумке."
+  ],
+  [
+   "o ponto (de ônibus)",
+   "остановка (автобуса)",
+   "O ponto fica ali na esquina. — Остановка вон там, на углу."
+  ],
+  [
+   "a fila",
+   "очередь",
+   "A fila está enorme. — Очередь огромная."
+  ],
+  [
+   "o sapato",
+   "туфли, ботинки (обувь)",
+   "Esse sapato aperta. — Эти ботинки жмут."
+  ],
+  [
+   "a sede",
+   "жажда (estar com sede — хотеть пить)",
+   "Estou com sede. — Я хочу пить."
+  ],
+  [
+   "o tio / a tia",
+   "дядя / тётя",
+   "O meu *tio* mora em Curitiba. — Мой дядя живёт в Куритибе.\nA minha *tia* é professora. — Моя тётя — учительница."
+  ],
+  [
+   "a esquina",
+   "угол (улицы)",
+   "A padaria fica na esquina. — Булочная на углу."
+  ],
+  [
+   "o troco",
+   "сдача",
+   "Pode ficar com o troco. — Сдачи не надо."
+  ],
+  [
+   "o fim",
+   "конец",
+   "No fim do mês não tenho dinheiro. — В конце месяца у меня нет денег."
+  ],
+  [
+   "o sorvete",
+   "мороженое",
+   "Um sorvete de chocolate! — Шоколадное мороженое!"
+  ]
+ ],
+ "group": "🇧🇷 Португальский (Бразилия) · A1–A2",
+ "reverse": true,
+ "new_per_day": 10
+}

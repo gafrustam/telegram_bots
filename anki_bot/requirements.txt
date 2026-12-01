@@ -1,0 +1,7 @@
+python-telegram-bot[job-queue]>=21,<22
+fsrs>=6,<7
+asyncpg>=0.29
+# 🔊 voice (Microsoft Edge neural voices; needs ffmpeg with libopus)
+edge-tts>=7,<8
+# personal FSRS parameters (Rust optimizer)
+fsrs-rs-python>=0.9,<0.10

@@ -1,0 +1,762 @@
+{
+ "order": 1,
+ "lang": "pt-BR",
+ "emoji": "🏃",
+ "name": "Глаголы · PT-BR",
+ "description": "150 самых нужных глаголов A1–A2 в порядке частотности: сначала основа (ser, ter, ir…), дальше — быт (cozinhar, alugar, consertar…). Похожие по смыслу пары (ser/estar, saber/conhecer, levar/trazer, voltar/devolver, aprender/ensinar) разнесены по разным дням, а в переводе есть подсказка, чем они отличаются. Под ответом — примеры из живой бразильской речи: на каждое значение, а у неправильных глаголов — на каждую форму.",
+ "cards": [
+  [
+   "ser",
+   "быть (постоянное: кто, какой)",
+   "Eu *sou* professor. — Я учитель.\nEla *é* médica. — Она врач.\nNós *somos* amigos. — Мы друзья.\nEles *são* de São Paulo. — Они из Сан-Паулу.\nEu *fui* professor por dez anos. — Я десять лет был учителем.\nA festa *foi* ótima. — Вечеринка была отличной.\nNós *fomos* colegas de escola. — Мы были одноклассниками.\nEles *foram* muito simpáticos. — Они были очень милы.\nQuando eu *era* criança, morava no Rio. — Когда я был ребёнком, я жил в Рио."
+  ],
+  [
+   "ter",
+   "иметь; у меня есть",
+   "Eu *tenho* dois irmãos. — У меня два брата.\nEla *tem* um carro novo. — У неё новая машина.\nNós *temos* uma casa na praia. — У нас есть дом на пляже.\nEles *têm* três filhos. — У них трое детей.\nOntem eu *tive* um dia difícil. — Вчера у меня был трудный день.\nEle *teve* uma ideia ótima. — У него появилась отличная идея.\nNós *tivemos* sorte. — Нам повезло.\nEles *tiveram* um bebê. — У них родился ребёнок.\nEu *tinha* um cachorro. — У меня была собака."
+  ],
+  [
+   "ir",
+   "идти, ехать (туда)",
+   "Eu *vou* para o trabalho. — Я иду на работу.\nEla *vai* de ônibus. — Она едет на автобусе.\nNós *vamos* à praia no sábado. — Мы едем на пляж в субботу.\nEles *vão* ao cinema. — Они идут в кино.\nEu *fui* ao mercado ontem. — Вчера я ходил в магазин.\nEle *foi* para casa. — Он пошёл домой.\nNós *fomos* de carro. — Мы поехали на машине.\nEles *foram* embora. — Они ушли.\nAntes eu *ia* à praia todo dia. — Раньше я каждый день ходил на пляж."
+  ],
+  [
+   "fazer",
+   "делать",
+   "Eu *faço* o jantar. — Я готовлю ужин.\nO que você *faz*? — Чем ты занимаешься?\nNós *fazemos* tudo juntos. — Мы всё делаем вместе.\nEles *fazem* pão em casa. — Они пекут хлеб дома.\nEu já *fiz* o dever de casa. — Я уже сделал домашнее задание.\nEle *fez* um bolo. — Он испёк торт.\nNós *fizemos* uma festa. — Мы устроили вечеринку.\nEles *fizeram* muito barulho. — Они сильно шумели.\nO trabalho já está *feito*. — Работа уже сделана.\nEu *farei* o possível. — Я сделаю всё возможное."
+  ],
+  [
+   "poder",
+   "мочь; можно",
+   "*Posso* entrar? — Можно войти?\nVocê *pode* me ajudar? — Ты можешь мне помочь?\nNós *podemos* ir juntos. — Мы можем пойти вместе.\nEles não *podem* vir hoje. — Они сегодня не могут прийти.\nEu não *pude* ir à festa. — Я не смог пойти на вечеринку.\nEle não *pôde* vir. — Он не смог прийти.\nNós não *pudemos* entrar. — Мы не смогли войти.\nEles não *puderam* ficar. — Они не смогли остаться."
+  ],
+  [
+   "querer",
+   "хотеть",
+   "Eu *quero* um café. — Я хочу кофе.\nEla *quer* viajar. — Она хочет путешествовать.\nNós *queremos* dois cafés. — Мы хотим два кофе.\nEles *querem* ficar aqui. — Они хотят остаться здесь.\nEu não *quis* incomodar. — Я не хотел беспокоить.\nNós *quisemos* ajudar. — Мы хотели помочь.\nEles não *quiseram* comer. — Они не захотели есть."
+  ],
+  [
+   "falar",
+   "говорить (на языке), разговаривать",
+   "Você *fala* inglês? — Ты говоришь по-английски?\nPreciso *falar* com você. — Мне нужно с тобой поговорить."
+  ],
+  [
+   "estar",
+   "быть, находиться (временно: состояние, где сейчас)",
+   "Eu *estou* cansado. — Я устал.\nEla *está* em casa. — Она дома.\nNós *estamos* no Brasil. — Мы в Бразилии.\nEles *estão* com fome. — Они голодные.\nOntem eu *estive* no médico. — Вчера я был у врача.\nEle *esteve* aqui de manhã. — Он был здесь утром.\nNós *estivemos* em Salvador em maio. — В мае мы были в Салвадоре.\nEles *estiveram* doentes a semana toda. — Они болели всю неделю."
+  ],
+  [
+   "saber",
+   "знать (факт); уметь",
+   "Eu *sei* nadar. — Я умею плавать.\nEle *sabe* onde fica o hotel. — Он знает, где гостиница.\nNós *sabemos* a resposta. — Мы знаем ответ.\nEles não *sabem* dirigir. — Они не умеют водить.\nEu *soube* da notícia ontem. — Я узнал новость вчера.\nNós *soubemos* só hoje. — Мы узнали только сегодня.\nEles *souberam* pela TV. — Они узнали об этом по телевизору."
+  ],
+  [
+   "comer",
+   "есть, кушать",
+   "Eu como arroz e feijão. — Я ем рис и фасоль."
+  ],
+  [
+   "ficar",
+   "оставаться; находиться (о месте)",
+   "Onde *fica* o banheiro? — Где здесь туалет?\nHoje vou *ficar* em casa. — Сегодня останусь дома."
+  ],
+  [
+   "ver",
+   "видеть",
+   "Eu *vejo* o mar daqui. — Я вижу море отсюда.\nVocê *vê* aquele prédio? — Ты видишь то здание?\nNós *vemos* os nossos pais aos domingos. — Мы видимся с родителями по воскресеньям.\nEles não *veem* nada daqui. — Они ничего отсюда не видят.\nEu *vi* o seu irmão ontem. — Вчера я видел твоего брата.\nEla *viu* o acidente. — Она видела аварию.\nNós *vimos* um filme ótimo. — Мы посмотрели отличный фильм.\nEles *viram* tudo. — Они всё видели.\nEu nunca tinha *visto* o mar. — Я никогда раньше не видел моря."
+  ],
+  [
+   "gostar (de)",
+   "нравиться, любить (что-то)",
+   "Eu *gosto* de café. — Я люблю кофе.\nVocê *gostou* do filme? — Тебе понравился фильм?"
+  ],
+  [
+   "vir",
+   "приходить, приезжать (сюда)",
+   "Eu *venho* aqui todo dia. — Я прихожу сюда каждый день.\nVocê *vem* à festa? — Ты придёшь на вечеринку?\nNós *vimos* aqui todo sábado. — Мы приезжаем сюда каждую субботу.\nEles *vêm* amanhã. — Они приедут завтра.\nEu *vim* de ônibus. — Я приехал на автобусе.\nEla *veio* me visitar. — Она приехала меня навестить.\nNós *viemos* de longe. — Мы приехали издалека.\nEles *vieram* à festa. — Они пришли на вечеринку.\nEle *vinha* aqui toda semana. — Он приезжал сюда каждую неделю.\nEstou *vindo*! — Уже иду!"
+  ],
+  [
+   "precisar (de)",
+   "нуждаться; мне нужно",
+   "Eu *preciso* de ajuda. — Мне нужна помощь.\n*Preciso* trabalhar hoje. — Сегодня мне нужно работать."
+  ],
+  [
+   "dar",
+   "давать",
+   "Eu *dou* aula de inglês. — Я даю уроки английского.\nVocê me *dá* o seu número? — Дашь мне свой номер?\nNós *damos* dinheiro para a nossa filha. — Мы даём деньги дочери.\nEles sempre *dão* bons presentes. — Они всегда дарят хорошие подарки.\nEu *dei* um livro para ele. — Я дал ему книгу.\nEla me *deu* um presente. — Она сделала мне подарок.\nNós *demos* o dinheiro para ele. — Мы отдали ему деньги.\nEles me *deram* o endereço. — Они дали мне адрес."
+  ],
+  [
+   "morar",
+   "жить, проживать (где-то)",
+   "Eu moro no Rio. — Я живу в Рио."
+  ],
+  [
+   "achar",
+   "полагать, считать (мнение: «acho que…»)",
+   "Eu acho que sim. — Думаю, что да."
+  ],
+  [
+   "trabalhar",
+   "работать",
+   "Eu trabalho em um banco. — Я работаю в банке."
+  ],
+  [
+   "beber",
+   "пить",
+   "Eu bebo muita água. — Я пью много воды."
+  ],
+  [
+   "dizer",
+   "сказать (что-то)",
+   "Eu sempre *digo* a verdade. — Я всегда говорю правду.\nEle *diz* que está cansado. — Он говорит, что устал.\nNós *dizemos* «oi» para todo mundo. — Мы всем говорим «привет».\nEles *dizem* que vai chover. — Они говорят, что будет дождь.\nEu *disse* que não. — Я сказал, что нет.\nNós já *dissemos* tchau. — Мы уже попрощались.\nEles *disseram* a verdade. — Они сказали правду.\nEu já tinha *dito* isso. — Я уже это говорил.\nEu te *direi* amanhã. — Я скажу тебе завтра."
+  ],
+  [
+   "conhecer",
+   "знать (быть знакомым); знакомиться",
+   "Você *conhece* a Ana? — Ты знаком с Аной?\n*Conheci* o meu marido no Rio. — Я познакомилась с мужем в Рио."
+  ],
+  [
+   "dormir",
+   "спать",
+   "Eu *durmo* oito horas. — Я сплю восемь часов.\nO bebê *dorme* o dia todo. — Малыш спит весь день."
+  ],
+  [
+   "estudar",
+   "изучать, заниматься (учёбой)",
+   "Eu *estudo* português. — Я изучаю португальский.\nEla *estuda* à noite. — Она занимается по вечерам."
+  ],
+  [
+   "entender",
+   "понимать",
+   "Não entendo. — Не понимаю."
+  ],
+  [
+   "comprar",
+   "покупать",
+   "Eu compro pão todo dia. — Я покупаю хлеб каждый день."
+  ],
+  [
+   "sair",
+   "выходить, уходить",
+   "Eu *saio* de casa às oito. — Я выхожу из дома в восемь.\nEla *sai* do trabalho às seis. — Она уходит с работы в шесть.\nNós *saímos* cedo hoje. — Сегодня мы вышли рано.\nEles *saem* às sete. — Они выходят в семь.\nEu já *saí* de casa. — Я уже вышел из дома.\nEla *saiu* sem dizer tchau. — Она ушла не попрощавшись.\nEles *saíram* de manhã. — Они ушли утром."
+  ],
+  [
+   "abrir",
+   "открывать",
+   "A loja *abre* às nove. — Магазин открывается в девять.\nO banco está *aberto*. — Банк открыт."
+  ],
+  [
+   "pensar",
+   "думать (размышлять: «pensar em»)",
+   "Eu penso em você. — Я думаю о тебе."
+  ],
+  [
+   "levar",
+   "брать с собой, относить (туда)",
+   "*Leva* o guarda-chuva! — Возьми с собой зонт!\nVou *levar* as crianças à escola. — Я отвезу детей в школу."
+  ],
+  [
+   "perguntar",
+   "спрашивать (задавать вопрос)",
+   "Posso perguntar uma coisa? — Можно кое-что спросить?"
+  ],
+  [
+   "acordar",
+   "просыпаться; будить",
+   "Eu *acordo* às sete. — Я просыпаюсь в семь.\nMe *acorda* às oito, por favor. — Разбуди меня в восемь, пожалуйста."
+  ],
+  [
+   "chegar",
+   "прибывать, приходить (добираться до места)",
+   "O ônibus chega às dez. — Автобус приходит в десять."
+  ],
+  [
+   "tomar",
+   "принимать (душ, лекарство); пить (кофе, сок)",
+   "Eu *tomo* banho de manhã. — Я принимаю душ утром.\nVamos *tomar* um café? — Выпьем кофе?"
+  ],
+  [
+   "pagar",
+   "платить",
+   "Posso *pagar* com cartão? — Можно заплатить картой?\nJá está *pago*. — Уже оплачено."
+  ],
+  [
+   "aprender",
+   "научиться, выучить (усвоить)",
+   "Eu aprendo rápido. — Я быстро учусь."
+  ],
+  [
+   "voltar",
+   "возвращаться",
+   "Eu volto amanhã. — Я вернусь завтра."
+  ],
+  [
+   "fechar",
+   "закрывать",
+   "Fecha a janela, por favor. — Закрой окно, пожалуйста."
+  ],
+  [
+   "pedir",
+   "просить; заказывать (еду)",
+   "Eu sempre *peço* ajuda. — Я всегда прошу о помощи.\nEla *pede* um café. — Она заказывает кофе.\nVou *pedir* uma pizza. — Я закажу пиццу."
+  ],
+  [
+   "começar",
+   "начинать(ся)",
+   "A aula começa às oito. — Урок начинается в восемь."
+  ],
+  [
+   "pegar",
+   "брать, хватать; садиться (на транспорт)",
+   "Eu *pego* o ônibus aqui. — Я сажусь на автобус здесь.\n*Pega* a minha bolsa, por favor. — Возьми мою сумку, пожалуйста."
+  ],
+  [
+   "esperar",
+   "ждать; надеяться",
+   "*Espera* um pouco! — Подожди немного!\n*Espero* que sim. — Надеюсь, что да."
+  ],
+  [
+   "ouvir",
+   "слышать; слушать",
+   "Eu *ouço* música no carro. — Я слушаю музыку в машине.\nVocê me *ouve*? — Ты меня слышишь?"
+  ],
+  [
+   "encontrar",
+   "находить; встречать",
+   "Não *encontro* a chave. — Не могу найти ключ.\n*Encontrei* a Ana no mercado. — Я встретил Ану в магазине."
+  ],
+  [
+   "trazer",
+   "приносить, привозить (сюда)",
+   "Eu *trago* o vinho. — Я принесу вино.\n*Traz* o cardápio, por favor. — Принеси меню, пожалуйста.\nNós *trazemos* o bolo. — Мы принесём торт.\nEles *trazem* comida de casa. — Они приносят еду из дома.\nEu *trouxe* um presente. — Я принёс подарок.\nNós *trouxemos* frutas da feira. — Мы привезли фрукты с рынка.\nEles *trouxeram* as crianças. — Они привезли детей.\nEu *trarei* o livro amanhã. — Я принесу книгу завтра."
+  ],
+  [
+   "ajudar",
+   "помогать",
+   "Você pode me ajudar? — Ты можешь мне помочь?"
+  ],
+  [
+   "assistir",
+   "смотреть (фильм, ТВ, матч)",
+   "Eu assisto TV à noite. — Я смотрю телевизор вечером."
+  ],
+  [
+   "escrever",
+   "писать",
+   "Eu *escrevo* uma mensagem. — Я пишу сообщение.\nO livro foi *escrito* em português. — Книга написана на португальском."
+  ],
+  [
+   "ler",
+   "читать",
+   "Eu *leio* antes de dormir. — Я читаю перед сном.\nEla *lê* muito. — Она много читает.\nNós *lemos* o jornal. — Мы читаем газету.\nEles *leem* em português. — Они читают по-португальски.\nEu *li* esse livro. — Я прочитал эту книгу.\nEle *leu* a minha mensagem. — Он прочитал моё сообщение.\nEles *leram* tudo. — Они всё прочитали."
+  ],
+  [
+   "procurar",
+   "искать",
+   "Estou procurando o meu celular. — Я ищу свой телефон."
+  ],
+  [
+   "deixar",
+   "оставлять; позволять",
+   "*Deixa* comigo! — Оставь это мне!\nEla não me *deixa* pagar. — Она не даёт мне заплатить."
+  ],
+  [
+   "passar",
+   "проходить, проезжать; проводить (время)",
+   "*Passei* o dia na praia. — Я провёл день на пляже.\nO ônibus *passa* aqui. — Автобус проезжает здесь."
+  ],
+  [
+   "colocar",
+   "класть, ставить",
+   "*Coloca* a mala aqui. — Поставь чемодан сюда.\n*Coloquei* a chave na bolsa. — Я положил ключ в сумку."
+  ],
+  [
+   "ter que",
+   "быть должным, приходиться (надо сделать)",
+   "*Tenho que* trabalhar amanhã. — Мне завтра надо работать.\nVocê *tem que* provar esse prato. — Ты должен попробовать это блюдо.\nNós *temos que* sair agora. — Нам надо выходить сейчас.\nEles *têm que* estudar. — Им надо учиться.\n*Tive que* trabalhar no sábado. — Пришлось работать в субботу.\nEla *teve que* voltar. — Ей пришлось вернуться.\nNós *tivemos que* esperar muito. — Нам пришлось долго ждать.\nEles *tiveram que* vender o carro. — Им пришлось продать машину.\nEu *tinha que* acordar cedo. — Мне надо было рано вставать."
+  ],
+  [
+   "conseguir",
+   "суметь, смочь (получилось)",
+   "Não *consigo* dormir. — Не могу уснуть.\nEla *consegue* ler sem óculos. — Она может читать без очков.\n*Consegui*! — Получилось!"
+  ],
+  [
+   "chamar",
+   "звать; вызывать (такси)",
+   "Vou *chamar* um táxi. — Я вызову такси.\n*Chama* o seu irmão para jantar. — Позови брата ужинать."
+  ],
+  [
+   "usar",
+   "использовать; носить (одежду)",
+   "Posso *usar* o seu carregador? — Можно взять твою зарядку?\nEla *usa* óculos. — Она носит очки."
+  ],
+  [
+   "viver",
+   "жить (существовать; о жизни вообще)",
+   "Quero viver perto do mar. — Хочу жить у моря. · «morar» — где проживаешь"
+  ],
+  [
+   "ligar",
+   "звонить (по телефону); включать",
+   "Te *ligo* mais tarde. — Позвоню тебе позже.\n*Liga* a TV, por favor. — Включи телевизор, пожалуйста."
+  ],
+  [
+   "jogar",
+   "играть (в игру, спорт); бросать",
+   "Ele *joga* futebol aos domingos. — Он играет в футбол по воскресеньям.\n*Joga* a bola para mim! — Брось мне мяч!"
+  ],
+  [
+   "entrar",
+   "входить",
+   "Pode entrar! — Входи!"
+  ],
+  [
+   "mudar",
+   "менять(ся); переезжать",
+   "Vou *mudar* de casa. — Я переезжаю.\nVocê *mudou* muito! — Ты сильно изменился!"
+  ],
+  [
+   "dever",
+   "быть должным; наверное (deve ser — должно быть)",
+   "Ele *deve* estar em casa. — Он, должно быть, дома.\nVocê *deve* descansar. — Ты должен отдохнуть."
+  ],
+  [
+   "lembrar (de)",
+   "помнить, вспоминать",
+   "Não *lembro* o nome dele. — Не помню, как его зовут.\nAgora *lembrei*! — Вспомнил!"
+  ],
+  [
+   "mandar",
+   "отправлять, присылать; велеть",
+   "Me *manda* uma mensagem. — Напиши мне (пришли сообщение).\nO médico *mandou* descansar. — Врач велел отдыхать."
+  ],
+  [
+   "viajar",
+   "путешествовать, ездить",
+   "Eu adoro *viajar*. — Обожаю путешествовать.\nEu *viajo* muito a trabalho. — Я часто езжу по работе."
+  ],
+  [
+   "acabar",
+   "кончаться; «acabar de» — только что (сделать)",
+   "*Acabei* de chegar. — Я только что пришёл.\nO filme já *acabou*. — Фильм уже закончился."
+  ],
+  [
+   "cozinhar",
+   "готовить (еду)",
+   "Quem cozinha hoje? — Кто сегодня готовит?"
+  ],
+  [
+   "tentar",
+   "пытаться, стараться",
+   "Vou tentar de novo. — Попробую ещё раз."
+  ],
+  [
+   "andar",
+   "ходить, гулять; ездить (на чём-то)",
+   "Gosto de *andar* na praia. — Люблю гулять по пляжу.\nEla *anda* de bicicleta. — Она ездит на велосипеде."
+  ],
+  [
+   "custar",
+   "стоить (о цене)",
+   "Isso custa vinte reais. — Это стоит двадцать реалов."
+  ],
+  [
+   "esquecer",
+   "забывать",
+   "Esqueci a chave em casa. — Я забыл ключ дома."
+  ],
+  [
+   "receber",
+   "получать",
+   "Recebi o seu e-mail. — Я получил твоё письмо."
+  ],
+  [
+   "parar",
+   "останавливать(ся); прекращать",
+   "*Para* aqui, por favor. — Остановите здесь, пожалуйста.\n*Parei* de fumar. — Я бросил курить."
+  ],
+  [
+   "mostrar",
+   "показывать",
+   "Me mostra a foto! — Покажи фото!"
+  ],
+  [
+   "sentir",
+   "чувствовать",
+   "*Sinto* a sua falta. — Я скучаю по тебе.\nComo você se *sente*? — Как ты себя чувствуешь?"
+  ],
+  [
+   "perder",
+   "терять; проигрывать; опаздывать (на транспорт)",
+   "Eu sempre *perco* a chave. — Я вечно теряю ключ.\nO meu time *perdeu* de novo. — Моя команда снова проиграла.\n*Perdi* o ônibus. — Я опоздал на автобус."
+  ],
+  [
+   "responder",
+   "отвечать",
+   "Ele não responde. — Он не отвечает."
+  ],
+  [
+   "acontecer",
+   "случаться, происходить",
+   "O que aconteceu? — Что случилось?"
+  ],
+  [
+   "ganhar",
+   "получать (зарплату, подарок); выигрывать",
+   "O Brasil *ganhou*! — Бразилия выиграла!\n*Ganhei* um presente. — Я получил подарок.\nEla *ganha* pouco. — Она мало получает.\nO jogo já está *ganho*. — Игра уже выиграна."
+  ],
+  [
+   "tirar",
+   "снимать (одежду, фото); вынимать",
+   "Posso *tirar* uma foto? — Можно сфотографировать?\n*Tira* o casaco. — Сними куртку.\n*Tirei* o dinheiro da bolsa. — Я вынул деньги из сумки."
+  ],
+  [
+   "preferir",
+   "предпочитать",
+   "*Prefiro* chá. — Я предпочитаю чай.\nEla *prefere* café. — Она предпочитает кофе."
+  ],
+  [
+   "conversar",
+   "разговаривать, болтать",
+   "A gente conversou a noite toda. — Мы проговорили всю ночь."
+  ],
+  [
+   "almoçar",
+   "обедать",
+   "Onde você almoça? — Где ты обедаешь?"
+  ],
+  [
+   "terminar",
+   "заканчивать",
+   "Já terminei o trabalho. — Я уже закончил работу."
+  ],
+  [
+   "explicar",
+   "объяснять",
+   "Pode explicar de novo? — Можешь объяснить ещё раз?"
+  ],
+  [
+   "vender",
+   "продавать",
+   "Eles vendem frutas na feira. — Они продают фрукты на рынке."
+  ],
+  [
+   "parecer",
+   "казаться; выглядеть",
+   "Você *parece* cansado. — Ты выглядишь уставшим.\n*Parece* que vai chover. — Кажется, пойдёт дождь."
+  ],
+  [
+   "subir",
+   "подниматься",
+   "Vamos *subir* de elevador. — Поднимемся на лифте.\nO elevador *sobe* devagar. — Лифт поднимается медленно.\nAs crianças *sobem* na árvore. — Дети залезают на дерево."
+  ],
+  [
+   "escolher",
+   "выбирать",
+   "Escolhe um filme. — Выбери фильм."
+  ],
+  [
+   "amar",
+   "любить (человека, сильно)",
+   "Eu te amo. — Я тебя люблю. · «gostar de» — просто нравиться"
+  ],
+  [
+   "descansar",
+   "отдыхать",
+   "Preciso descansar. — Мне нужно отдохнуть."
+  ],
+  [
+   "pôr",
+   "класть, ставить; надевать",
+   "Eu *ponho* a chave aqui. — Я кладу ключ сюда.\n*Põe* o casaco, está frio. — Надень куртку, холодно.\nNós *pomos* a mesa às sete. — Мы накрываем на стол в семь.\nEles *põem* açúcar no café. — Они кладут сахар в кофе.\nEu *pus* a mala no carro. — Я положил чемодан в машину.\nEla *pôs* o vestido novo. — Она надела новое платье.\nNós *pusemos* tudo na mesa. — Мы поставили всё на стол.\nEles *puseram* o bebê na cama. — Они положили малыша в кровать.\nAntes eu *punha* açúcar no café. — Раньше я клал сахар в кофе.\nA mesa está *posta*. — Стол накрыт."
+  ],
+  [
+   "gastar",
+   "тратить",
+   "*Gastei* muito dinheiro. — Я потратил много денег.\nO dinheiro já foi *gasto*. — Деньги уже потрачены."
+  ],
+  [
+   "jantar",
+   "ужинать",
+   "Vamos jantar fora hoje? — Поужинаем сегодня в ресторане?"
+  ],
+  [
+   "continuar",
+   "продолжать",
+   "Continua, estou ouvindo. — Продолжай, я слушаю."
+  ],
+  [
+   "ensinar",
+   "учить, преподавать (кого-то)",
+   "Ela ensina inglês. — Она преподаёт английский. · «aprender» — учиться самому"
+  ],
+  [
+   "contar",
+   "рассказывать; считать",
+   "Me *conta* tudo! — Расскажи мне всё!\n*Conta* até dez. — Сосчитай до десяти."
+  ],
+  [
+   "correr",
+   "бегать",
+   "Eu corro todo dia de manhã. — Я бегаю каждое утро."
+  ],
+  [
+   "buscar",
+   "забирать (кого-то, откуда-то); искать",
+   "Vou te *buscar* no aeroporto. — Я заберу тебя из аэропорта.\nEle *busca* um trabalho novo. — Он ищет новую работу."
+  ],
+  [
+   "lavar",
+   "мыть, стирать",
+   "Vou *lavar* a louça. — Я помою посуду.\nPreciso *lavar* a roupa. — Мне надо постирать одежду."
+  ],
+  [
+   "descer",
+   "спускаться; выходить (из транспорта)",
+   "Vou *descer* no próximo ponto. — Я выйду на следующей остановке.\nVamos *descer* de escada. — Спустимся по лестнице."
+  ],
+  [
+   "adorar",
+   "обожать",
+   "Adoro chocolate! — Обожаю шоколад!"
+  ],
+  [
+   "dirigir",
+   "водить (машину)",
+   "Você sabe dirigir? — Ты умеешь водить?"
+  ],
+  [
+   "sentar",
+   "садиться",
+   "Senta aqui! — Садись сюда!"
+  ],
+  [
+   "acreditar (em)",
+   "верить",
+   "Não acredito! — Не может быть! (Не верю!)"
+  ],
+  [
+   "visitar",
+   "навещать, посещать",
+   "Vou *visitar* a minha avó. — Я навещу бабушку.\nQuero *visitar* o museu. — Хочу посетить музей."
+  ],
+  [
+   "funcionar",
+   "работать (о технике)",
+   "O elevador não funciona. — Лифт не работает. · «trabalhar» — о людях"
+  ],
+  [
+   "levantar",
+   "поднимать; «levantar-se» — вставать",
+   "Eu me *levanto* às seis. — Я встаю в шесть.\n*Levanta* a mão! — Подними руку!"
+  ],
+  [
+   "limpar",
+   "убирать, чистить",
+   "Preciso *limpar* a casa. — Мне надо убраться дома.\nVou *limpar* o sapato. — Я почищу ботинки.\nA cozinha já está *limpa*. — На кухне уже чисто."
+  ],
+  [
+   "convidar",
+   "приглашать",
+   "Ele me convidou para jantar. — Он пригласил меня на ужин."
+  ],
+  [
+   "experimentar",
+   "пробовать (еду); примерять",
+   "Posso *experimentar*? — Можно примерить?\n*Experimenta* esse bolo! — Попробуй этот торт!"
+  ],
+  [
+   "desligar",
+   "выключать; класть трубку",
+   "*Desliga* a TV, por favor. — Выключи телевизор, пожалуйста.\nPreciso *desligar*, tchau! — Мне надо положить трубку, пока!"
+  ],
+  [
+   "virar",
+   "поворачивать; становиться (кем-то)",
+   "*Vira* à direita. — Поверни направо.\nEle *virou* médico. — Он стал врачом."
+  ],
+  [
+   "cantar",
+   "петь",
+   "Ela canta muito bem. — Она очень хорошо поёт."
+  ],
+  [
+   "alugar",
+   "снимать, брать в аренду",
+   "Quero alugar um apartamento. — Хочу снять квартиру."
+  ],
+  [
+   "decidir",
+   "решать (принимать решение)",
+   "Ainda não decidi. — Я ещё не решил."
+  ],
+  [
+   "doer",
+   "болеть (о части тела)",
+   "Minha cabeça *dói*. — У меня болит голова.\nOs meus pés *doem*. — У меня болят ноги.\nOntem o meu dente *doeu* muito. — Вчера у меня сильно болел зуб.\nAs pernas *doeram* a noite toda. — Ноги болели всю ночь."
+  ],
+  [
+   "trocar",
+   "менять, обменивать",
+   "Posso *trocar* essa camisa? — Можно обменять эту рубашку?\nPreciso *trocar* a lâmpada. — Мне надо поменять лампочку."
+  ],
+  [
+   "cair",
+   "падать",
+   "Eu sempre *caio* de bicicleta. — Я вечно падаю с велосипеда.\nCuidado para não *cair*! — Осторожно, не упади!\nO bebê *cai* toda hora. — Малыш всё время падает.\nNós *caímos* de bicicleta. — Мы упали с велосипеда.\nAs folhas *caem* no outono. — Листья падают осенью.\nEu *caí* na rua. — Я упал на улице.\nEla *caiu* da escada. — Она упала с лестницы.\nEles *caíram* no mar. — Они упали в море."
+  ],
+  [
+   "seguir",
+   "следовать; идти дальше",
+   "Eu *sigo* as regras. — Я следую правилам.\nEle *segue* a gente. — Он идёт за нами.\n*Siga* em frente. — Идите прямо."
+  ],
+  [
+   "dançar",
+   "танцевать",
+   "Vamos dançar? — Потанцуем?"
+  ],
+  [
+   "nascer",
+   "рождаться",
+   "Eu nasci em Moscou. — Я родился в Москве."
+  ],
+  [
+   "preparar",
+   "готовить, подготавливать",
+   "Vou preparar o jantar. — Я приготовлю ужин."
+  ],
+  [
+   "deitar",
+   "ложиться; укладывать",
+   "Vou *deitar* um pouco. — Пойду прилягу.\nEla *deita* o bebê às oito. — Она укладывает малыша в восемь."
+  ],
+  [
+   "devolver",
+   "возвращать (вещь)",
+   "Amanhã te devolvo o livro. — Завтра верну тебе книгу. · «voltar» — возвращаться самому"
+  ],
+  [
+   "faltar",
+   "не хватать; отсутствовать",
+   "*Falta* sal. — Не хватает соли.\nEle *faltou* à aula hoje. — Сегодня его не было на занятии."
+  ],
+  [
+   "casar",
+   "жениться, выходить замуж",
+   "Eles vão *casar* em maio. — Они поженятся в мае.\nEle *casou* com a Ana. — Он женился на Ане.\nEla *casou* com o Pedro. — Она вышла замуж за Педру."
+  ],
+  [
+   "nadar",
+   "плавать",
+   "Vamos nadar no mar? — Поплаваем в море?"
+  ],
+  [
+   "quebrar",
+   "ломать(ся), разбивать",
+   "*Quebrei* o copo. — Я разбил стакан.\nO carro *quebrou*. — Машина сломалась."
+  ],
+  [
+   "chorar",
+   "плакать",
+   "O bebê está chorando. — Малыш плачет."
+  ],
+  [
+   "reservar",
+   "бронировать",
+   "Reservei uma mesa para dois. — Я забронировал столик на двоих."
+  ],
+  [
+   "guardar",
+   "хранить; убирать (на место)",
+   "*Guarda* o celular na bolsa. — Убери телефон в сумку.\nEle *guarda* dinheiro em casa. — Он хранит деньги дома."
+  ],
+  [
+   "brincar",
+   "играть (о детях); шутить",
+   "As crianças estão *brincando*. — Дети играют. · «jogar» — в игру с правилами\nEstou *brincando*! — Я шучу!"
+  ],
+  [
+   "acender",
+   "зажигать; включать (свет)",
+   "*Acende* a luz, por favor. — Включи свет, пожалуйста.\nEle *acendeu* uma vela. — Он зажёг свечу.\nA luz está *acesa*. — Свет горит."
+  ],
+  [
+   "morrer",
+   "умирать",
+   "Estou *morrendo* de fome! — Умираю с голоду!\nO peixe já está *morto*. — Рыба уже мёртвая."
+  ],
+  [
+   "cuidar (de)",
+   "заботиться, присматривать",
+   "Ela *cuida* das crianças. — Она присматривает за детьми.\nEle *cuida* da mãe doente. — Он заботится о больной матери."
+  ],
+  [
+   "rir",
+   "смеяться",
+   "Eu *rio* muito com ele. — С ним я много смеюсь.\nEla *ri* de tudo. — Она над всем смеётся.\nNós *rimos* muito ontem. — Вчера мы много смеялись.\nEles *riem* alto. — Они громко смеются.\nA gente *riu* muito. — Мы очень смеялись.\nEles *riram* da piada. — Они посмеялись над шуткой."
+  ],
+  [
+   "carregar",
+   "заряжать; нести, тащить",
+   "Preciso *carregar* o celular. — Мне надо зарядить телефон.\nEle *carrega* as malas. — Он несёт чемоданы."
+  ],
+  [
+   "atrasar",
+   "опаздывать, задерживать(ся)",
+   "Desculpa, me *atrasei*. — Извини, я опоздал.\nO voo *atrasou* duas horas. — Рейс задержался на два часа."
+  ],
+  [
+   "consertar",
+   "чинить",
+   "Você pode consertar? — Ты можешь починить?"
+  ],
+  [
+   "preocupar-se",
+   "волноваться, беспокоиться",
+   "Não se preocupe! — Не волнуйся!"
+  ],
+  [
+   "emprestar",
+   "одалживать, давать взаймы",
+   "Me empresta uma caneta? — Одолжишь ручку?"
+  ],
+  [
+   "sonhar",
+   "мечтать; видеть сон",
+   "*Sonhei* com você. — Ты мне снился.\nEu *sonho* em morar no Brasil. — Я мечтаю жить в Бразилии."
+  ],
+  [
+   "demorar",
+   "долго длиться; задерживаться",
+   "Vai *demorar* muito? — Это надолго?\nPor que você *demorou* tanto? — Почему ты так задержался?"
+  ],
+  [
+   "crescer",
+   "расти",
+   "As crianças crescem rápido. — Дети быстро растут."
+  ],
+  [
+   "apagar",
+   "гасить, выключать (свет); стирать",
+   "*Apaga* a luz. — Выключи свет.\n*Apaguei* a mensagem. — Я стёр сообщение."
+  ],
+  [
+   "aproveitar",
+   "пользоваться (случаем); наслаждаться",
+   "*Aproveita* a viagem! — Наслаждайся поездкой!\nVou *aproveitar* para descansar. — Воспользуюсь случаем, чтобы отдохнуть."
+  ],
+  [
+   "odiar",
+   "ненавидеть",
+   "*Odeio* acordar cedo. — Ненавижу рано вставать.\nEla *odeia* chuva. — Она ненавидит дождь.\nNós *odiamos* filas. — Мы ненавидим очереди.\nEles *odeiam* esperar. — Они ненавидят ждать."
+  ],
+  [
+   "esquentar",
+   "разогревать, греть",
+   "Vou esquentar a comida. — Я разогрею еду."
+  ]
+ ],
+ "group": "🇧🇷 Португальский (Бразилия) · A1–A2",
+ "reverse": true,
+ "new_per_day": 10
+}

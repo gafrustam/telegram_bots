@@ -1,0 +1,74 @@
+"""Human-readable activity journal: what was written in the chat, by whom, and what the bot did.
+
+One file per day in logs/ (dir 700, files 600), times in Vietnam time. Secrets are replaced with
+asterisks before anything is written. Separate from the technical log (journalctl -u philo-bot).
+"""
+
+import os
+import re
+import time
+from datetime import datetime, timedelta
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+LOG_DIR = Path(__file__).resolve().parent / "logs"
+VN_TZ = ZoneInfo("Asia/Ho_Chi_Minh")
+KEEP_DAYS = 90
+STARS = "********"
+
+# Well-known key formats
+SECRET_RE = re.compile(
+    r"sk-[A-Za-z0-9_\-]{20,}"                 # OpenAI / Anthropic
+    r"|gh[pousr]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{30,}"
+    r"|xox[abposr]-[A-Za-z0-9\-]{10,}"         # Slack
+    r"|AKIA[0-9A-Z]{16}"                       # AWS access key id
+    r"|AIza[0-9A-Za-z_\-]{35}"                 # Google
+    r"|\b\d{8,10}:[A-Za-z0-9_\-]{35}\b"         # Telegram bot token
+    r"|-----BEGIN [A-Z ]*PRIVATE KEY-----[\s\S]*?(?:-----END [A-Z ]*PRIVATE KEY-----|$)"
+)
+# NAME=value / NAME: value where the name looks like a secret: keep the name, hide the value
+ASSIGNMENT_RE = re.compile(
+    r"(?i)\b([A-Z0-9_\-]*(?:KEY|TOKEN|SECRET|PASSWORD|PASSWD|PWD|CREDENTIALS?|AUTH)[A-Z0-9_\-]*)"
+    r"(\s*[=:]\s*)(['\"]?)(?!bearer\b)([^\s'\"]{4,})\3"
+)
+BEARER_RE = re.compile(r"(?i)(bearer\s+)[A-Za-z0-9._\-~+/=]{8,}")
+
+
+def redact(text: str, extra: list[str] = (), aggressive: bool = True) -> str:
+    """Replace secrets with asterisks. `extra`: exact strings known to be secret.
+    `aggressive` also hides values of NAME=value pairs and bearer tokens (may over-redact code)."""
+    if not text:
+        return text
+    for secret in sorted(set(extra), key=len, reverse=True):
+        text = text.replace(secret, STARS)
+    text = SECRET_RE.sub(STARS, text)
+    if not aggressive:
+        return text
+    text = BEARER_RE.sub(lambda m: m[1] + STARS, text)  # before ASSIGNMENT_RE, which would eat "Bearer"
+    return ASSIGNMENT_RE.sub(
+        lambda m: m[0] if m[4] == STARS else f"{m[1]}{m[2]}{m[3]}{STARS}{m[3]}", text
+    )
+
+
+# ---------- writing ----------
+
+def write(lines: list[str]) -> None:
+    """Append a block to today's journal."""
+    LOG_DIR.mkdir(mode=0o700, exist_ok=True)
+    path = LOG_DIR / f"{datetime.now(VN_TZ):%Y-%m-%d}.log"
+    fd = os.open(path, os.O_WRONLY | os.O_CREAT | os.O_APPEND, 0o600)
+    with os.fdopen(fd, "a", encoding="utf-8") as f:
+        f.write("\n".join(lines) + "\n\n")
+
+
+def event(text: str) -> None:
+    """One-line event: a button press, a command, an error."""
+    write([f"· {datetime.now(VN_TZ):%H:%M:%S} {redact(text)}"])
+
+
+def cleanup() -> None:
+    """Delete journal files older than KEEP_DAYS."""
+    cutoff = time.time() - timedelta(days=KEEP_DAYS).total_seconds()
+    for path in LOG_DIR.glob("*.log"):
+        if path.stat().st_mtime < cutoff:
+            path.unlink(missing_ok=True)

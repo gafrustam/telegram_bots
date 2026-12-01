@@ -1,0 +1,142 @@
+{
+ "order": 3,
+ "lang": "pt-BR",
+ "emoji": "📍",
+ "name": "Предлоги · PT-BR",
+ "description": "26 предлогов и предложных выражений. Предлог бессмысленно учить без контекста, поэтому у каждого — подсказка «где? куда? когда?» и короткая фраза. Слияния с артиклем (no/na, do/da, pelo/pela, ao/à) — отдельными карточками: в речи они встречаются чаще, чем голые em, de, por. Под ответом — примеры из живой бразильской речи: на каждое значение и каждую форму.",
+ "cards": [
+  [
+   "em",
+   "в, на (где? — базовая форма)",
+   "Estou *em* casa. — Я дома.\nMoro *em* São Paulo. — Я живу в Сан-Паулу.\nEla mora *em* uma ilha. — Она живёт на острове."
+  ],
+  [
+   "de",
+   "из; (чей: принадлежность)",
+   "Eu sou *de* Moscou. — Я из Москвы.\n*De* quem é essa bolsa? — Чья это сумка?"
+  ],
+  [
+   "com",
+   "с (вместе с)",
+   "Café com leite. — Кофе с молоком."
+  ],
+  [
+   "para",
+   "для; чтобы; в, на (куда — в речи «pra»)",
+   "Vou *para* casa. — Я иду домой.\nVamos *para* a praia. — Пойдём на пляж.\nIsso é *para* você. — Это для тебя.\nTrabalho *para* viver. — Я работаю, чтобы жить."
+  ],
+  [
+   "perto de",
+   "недалеко от, близко к",
+   "Moro perto do metrô. — Я живу недалеко от метро."
+  ],
+  [
+   "no / na",
+   "в, на (em + o / em + a)",
+   "O gato está *no* quarto. — Кот в комнате.\nEla está *na* praia. — Она на пляже."
+  ],
+  [
+   "antes de",
+   "перед, до (чего-то по времени: antes do almoço)",
+   "Lavo as mãos *antes do* almoço. — Я мою руки перед обедом.\nChego *antes das* oito. — Приду до восьми."
+  ],
+  [
+   "do / da",
+   "из; (чей) (de + o / de + a)",
+   "O carro *do* Pedro. — Машина Педру.\nEla é *da* Bahia. — Она из Баии."
+  ],
+  [
+   "sem",
+   "без",
+   "Café sem açúcar. — Кофе без сахара."
+  ],
+  [
+   "até",
+   "до (докуда / до какого момента)",
+   "Vou *até* a esquina. — Я дойду до угла.\nTrabalho *até* as seis. — Я работаю до шести."
+  ],
+  [
+   "em cima de",
+   "на, сверху на (поверхности)",
+   "O livro está em cima da mesa. — Книга на столе."
+  ],
+  [
+   "por",
+   "через, по; за («спасибо за…»)",
+   "Obrigado *por* tudo! — Спасибо за всё!\nViajamos *por* várias cidades. — Мы ездили по разным городам.\nFomos *por* Lisboa. — Мы летели через Лиссабон."
+  ],
+  [
+   "longe de",
+   "далеко от",
+   "A praia é longe daqui. — Пляж далеко отсюда."
+  ],
+  [
+   "depois de",
+   "после (чего-то)",
+   "Depois do trabalho, vou para a academia. — После работы я иду в спортзал."
+  ],
+  [
+   "a / ao / à",
+   "в (о времени: às oito); к, в (куда — книжн.)",
+   "A aula é *às* oito. — Урок в восемь.\nVou *a* Salvador. — Я еду в Салвадор.\nVou *ao* médico. — Я иду к врачу.\nVamos *à* praia. — Мы идём на пляж."
+  ],
+  [
+   "embaixo de",
+   "под",
+   "O gato está embaixo da cama. — Кот под кроватью."
+  ],
+  [
+   "desde",
+   "с (какого-то времени)",
+   "Moro aqui desde 2020. — Я живу здесь с 2020 года."
+  ],
+  [
+   "ao lado de",
+   "рядом, сбоку от",
+   "A farmácia fica ao lado do banco. — Аптека рядом с банком."
+  ],
+  [
+   "pelo / pela",
+   "по, через; за (por + o / por + a)",
+   "Passeamos *pelo* centro. — Мы гуляли по центру.\nO ladrão entrou *pela* janela. — Вор влез через окно.\nObrigado *pela* ajuda! — Спасибо за помощь!"
+  ],
+  [
+   "dentro de",
+   "внутри, в (чём-то)",
+   "A chave está dentro da bolsa. — Ключ в сумке."
+  ],
+  [
+   "na frente de",
+   "перед (в пространстве)",
+   "Te espero na frente do cinema. — Жду тебя перед кинотеатром."
+  ],
+  [
+   "sobre",
+   "о, про (тема)",
+   "Um livro sobre o Brasil. — Книга о Бразилии."
+  ],
+  [
+   "entre",
+   "между",
+   "Entre a casa e a escola. — Между домом и школой."
+  ],
+  [
+   "durante",
+   "во время",
+   "Eu durmo durante a viagem. — Я сплю во время поездки."
+  ],
+  [
+   "fora de",
+   "вне, снаружи",
+   "Hoje vou comer fora de casa. — Сегодня поем не дома."
+  ],
+  [
+   "atrás de",
+   "за, позади",
+   "O carro está atrás da casa. — Машина за домом."
+  ]
+ ],
+ "group": "🇧🇷 Португальский (Бразилия) · A1–A2",
+ "reverse": true,
+ "new_per_day": 10
+}

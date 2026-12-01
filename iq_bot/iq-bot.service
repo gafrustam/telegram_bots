@@ -1,0 +1,18 @@
+[Unit]
+Description=Telegram bot: adaptive IQ test (iq_bot)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/home/ubuntu/iq_bot
+Environment=PATH=/usr/local/bin:/usr/bin:/bin
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/home/ubuntu/iq_bot/.venv/bin/python /home/ubuntu/iq_bot/bot.py
+# На Restart=always держится самоперезапуск: бот завершает себя, systemd поднимает его с новым кодом
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

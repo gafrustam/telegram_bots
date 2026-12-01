@@ -1,0 +1,18 @@
+[Unit]
+Description=Telegram bot: names and faces memory game
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/home/ubuntu/faces_bot
+Environment=PATH=/home/ubuntu/.local/bin:/usr/local/bin:/usr/bin:/bin
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/home/ubuntu/faces_bot/.venv/bin/python /home/ubuntu/faces_bot/bot.py
+# На Restart=always держится самоперезапуск: бот завершает себя, systemd поднимает его с новым кодом
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
